@@ -1,0 +1,301 @@
+{
+  "pri38_all": {
+    "n": 38,
+    "category_counts": {
+      "high": 34,
+      "moderate": 4
+    },
+    "pri_score": {
+      "mean": 0.7613263157894736,
+      "sd": 0.05469652236689931,
+      "min": 0.6485,
+      "max": 0.8317,
+      "n": 38
+    },
+    "pri_ad_component": {
+      "mean": 0.7927868421052633,
+      "sd": 0.10404208132796786,
+      "min": 0.5403,
+      "max": 0.935,
+      "n": 38
+    },
+    "pri_ensemble_component": {
+      "mean": 0.9403631578947371,
+      "sd": 0.041706447884752605,
+      "min": 0.8196,
+      "max": 0.9887,
+      "n": 38
+    },
+    "pri_conformal_component": {
+      "mean": 0.8796894736842105,
+      "sd": 0.1350278385500534,
+      "min": 0.5,
+      "max": 1.0,
+      "n": 38
+    },
+    "pri_performance_component": {
+      "mean": 0.44989999999999997,
+      "sd": 5.625630069667006e-17,
+      "min": 0.4499,
+      "max": 0.4499,
+      "n": 38
+    }
+  },
+  "pri38_by_group": {
+    "approved": {
+      "n": 25,
+      "category_counts": {
+        "high": 23,
+        "moderate": 2
+      },
+      "pri_score": {
+        "mean": 0.7809799999999999,
+        "sd": 0.05244342189445689,
+        "min": 0.6485,
+        "max": 0.8317,
+        "n": 25
+      },
+      "pri_ad_component": {
+        "mean": 0.838388,
+        "sd": 0.09512846279286413,
+        "min": 0.5403,
+        "max": 0.935,
+        "n": 25
+      },
+      "pri_ensemble_component": {
+        "mean": 0.9502999999999999,
+        "sd": 0.04210012866171947,
+        "min": 0.8196,
+        "max": 0.9887,
+        "n": 25
+      },
+      "pri_conformal_component": {
+        "mean": 0.897136,
+        "sd": 0.1384500959431472,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 25
+      },
+      "pri_performance_component": {
+        "mean": 0.4499,
+        "sd": 0.0,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 25
+      }
+    },
+    "withdrawn": {
+      "n": 13,
+      "category_counts": {
+        "moderate": 2,
+        "high": 11
+      },
+      "pri_score": {
+        "mean": 0.7235307692307693,
+        "sd": 0.03703436207576654,
+        "min": 0.6612,
+        "max": 0.7989,
+        "n": 13
+      },
+      "pri_ad_component": {
+        "mean": 0.7050923076923077,
+        "sd": 0.05112793531163537,
+        "min": 0.6259,
+        "max": 0.81,
+        "n": 13
+      },
+      "pri_ensemble_component": {
+        "mean": 0.921253846153846,
+        "sd": 0.034886783920385835,
+        "min": 0.8617,
+        "max": 0.9739,
+        "n": 13
+      },
+      "pri_conformal_component": {
+        "mean": 0.8461384615384616,
+        "sd": 0.1265956788260796,
+        "min": 0.5714,
+        "max": 1.0,
+        "n": 13
+      },
+      "pri_performance_component": {
+        "mean": 0.44990000000000013,
+        "sd": 1.1555567610933196e-16,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 13
+      }
+    }
+  },
+  "pri50_by_class": {
+    "CLASS_A_ESTABLISHED": {
+      "n": 15,
+      "category_counts": {
+        "high": 14,
+        "moderate": 1
+      },
+      "pri_score": {
+        "mean": 0.7871666666666666,
+        "sd": 0.053456666919059204,
+        "min": 0.6536,
+        "max": 0.8317,
+        "n": 15
+      },
+      "pri_ad_component": {
+        "mean": 0.8647933333333334,
+        "sd": 0.07583589864839424,
+        "min": 0.6447,
+        "max": 0.935,
+        "n": 15
+      },
+      "pri_ensemble_component": {
+        "mean": 0.9486733333333334,
+        "sd": 0.047236055639531885,
+        "min": 0.8196,
+        "max": 0.987,
+        "n": 15
+      },
+      "pri_conformal_component": {
+        "mean": 0.8904666666666667,
+        "sd": 0.142519500754241,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 15
+      },
+      "pri_performance_component": {
+        "mean": 0.4499000000000002,
+        "sd": 1.7237850130861175e-16,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 15
+      }
+    },
+    "CLASS_B_NATURAL": {
+      "n": 10,
+      "category_counts": {
+        "high": 8,
+        "moderate": 2
+      },
+      "pri_score": {
+        "mean": 0.7331000000000001,
+        "sd": 0.048173252144963416,
+        "min": 0.6673,
+        "max": 0.8091,
+        "n": 10
+      },
+      "pri_ad_component": {
+        "mean": 0.72181,
+        "sd": 0.11738413152267785,
+        "min": 0.5176,
+        "max": 0.8975,
+        "n": 10
+      },
+      "pri_ensemble_component": {
+        "mean": 0.92494,
+        "sd": 0.03440036175520381,
+        "min": 0.8771,
+        "max": 0.9812,
+        "n": 10
+      },
+      "pri_conformal_component": {
+        "mean": 0.8642799999999999,
+        "sd": 0.09191759352811626,
+        "min": 0.7857,
+        "max": 1.0,
+        "n": 10
+      },
+      "pri_performance_component": {
+        "mean": 0.4499000000000001,
+        "sd": 5.851389114294502e-17,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 10
+      }
+    },
+    "CLASS_C_PROTAC_MACRO": {
+      "n": 10,
+      "category_counts": {
+        "null": 6,
+        "unreliable": 1,
+        "high": 3
+      },
+      "pri_score": {
+        "mean": 0.6867249999999999,
+        "sd": 0.13801723020454124,
+        "min": 0.4863,
+        "max": 0.7898,
+        "n": 4
+      },
+      "pri_ad_component": {
+        "mean": 0.5873999999999999,
+        "sd": 0.33391265324931907,
+        "min": 0.1329,
+        "max": 0.8744,
+        "n": 4
+      },
+      "pri_ensemble_component": {
+        "mean": 0.93505,
+        "sd": 0.07589385131001503,
+        "min": 0.8217,
+        "max": 0.9805,
+        "n": 4
+      },
+      "pri_conformal_component": {
+        "mean": 0.821425,
+        "sd": 0.12369730191075307,
+        "min": 0.6429,
+        "max": 0.9286,
+        "n": 4
+      },
+      "pri_performance_component": {
+        "mean": 0.4499,
+        "sd": 0.0,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 4
+      }
+    },
+    "CLASS_D_FRAGMENTS": {
+      "n": 15,
+      "category_counts": {
+        "high": 15
+      },
+      "pri_score": {
+        "mean": 0.79972,
+        "sd": 0.027575926354081293,
+        "min": 0.7452,
+        "max": 0.8226,
+        "n": 15
+      },
+      "pri_ad_component": {
+        "mean": 0.8185533333333332,
+        "sd": 0.09151249615424635,
+        "min": 0.627,
+        "max": 0.8881,
+        "n": 15
+      },
+      "pri_ensemble_component": {
+        "mean": 0.9743400000000001,
+        "sd": 0.009075067886404881,
+        "min": 0.9581,
+        "max": 0.9859,
+        "n": 15
+      },
+      "pri_conformal_component": {
+        "mean": 0.9904799999999999,
+        "sd": 0.025123216354599187,
+        "min": 0.9286,
+        "max": 1.0,
+        "n": 15
+      },
+      "pri_performance_component": {
+        "mean": 0.4499000000000002,
+        "sd": 1.7237850130861175e-16,
+        "min": 0.4499,
+        "max": 0.4499,
+        "n": 15
+      }
+    }
+  },
+  "n50": 50
+}

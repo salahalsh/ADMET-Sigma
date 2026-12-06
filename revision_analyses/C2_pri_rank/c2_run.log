@@ -1,0 +1,87 @@
+2026-11-03 08:24:18,944 WARNING From D:\myTools\Tool - InsilicoX Project\insilicox_env\Lib\site-packages\tensorflow\python\util\deprecation.py:588: calling function (from tensorflow.python.eager.polymorphic_function.polymorphic_function) with experimental_relax_shapes is deprecated and will be removed in a future version.
+Instructions for updating:
+experimental_relax_shapes is deprecated, use reduce_retracing instead
+2026-11-03 08:24:19,758 INFO About to featurize tox21 dataset.
+2026-11-03 08:24:19,758 INFO Loading raw samples now.
+2026-11-03 08:24:19,758 INFO shard_size: 8192
+2026-11-03 08:24:19,759 INFO About to start loading CSV from D:\tmp\jcamd_C\dc_tox21\tox21.csv.gz
+2026-11-03 08:24:19,804 INFO Loading shard 1 of size 8192.
+2026-11-03 08:24:19,815 INFO About to featurize shard.
+2026-11-03 08:24:19,817 INFO Featurizing datapoint 0
+2026-11-03 08:24:20,956 INFO Featurizing datapoint 1000
+2026-11-03 08:24:21,325 WARNING Failed to featurize datapoint 1322, None. Appending empty array
+2026-11-03 08:24:21,325 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:22,026 INFO Featurizing datapoint 2000
+2026-11-03 08:24:22,345 WARNING Failed to featurize datapoint 2290, None. Appending empty array
+2026-11-03 08:24:22,345 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:22,350 WARNING Failed to featurize datapoint 2297, None. Appending empty array
+2026-11-03 08:24:22,351 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:23,083 INFO Featurizing datapoint 3000
+2026-11-03 08:24:23,695 WARNING Failed to featurize datapoint 3558, None. Appending empty array
+2026-11-03 08:24:23,695 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:24,168 INFO Featurizing datapoint 4000
+2026-11-03 08:24:24,787 WARNING Failed to featurize datapoint 4565, None. Appending empty array
+2026-11-03 08:24:24,787 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:24,881 WARNING Failed to featurize datapoint 4649, None. Appending empty array
+2026-11-03 08:24:24,881 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:25,260 INFO Featurizing datapoint 5000
+2026-11-03 08:24:25,849 WARNING Failed to featurize datapoint 5538, None. Appending empty array
+2026-11-03 08:24:25,849 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:26,339 INFO Featurizing datapoint 6000
+2026-11-03 08:24:27,146 WARNING Failed to featurize datapoint 6723, None. Appending empty array
+2026-11-03 08:24:27,146 WARNING Exception message: Python argument types in
+    rdkit.Chem.rdmolfiles.CanonicalRankAtoms(NoneType)
+did not match C++ signature:
+    CanonicalRankAtoms(class RDKit::ROMol mol, bool breakTies=True, bool includeChirality=True, bool includeIsotopes=True, bool includeAtomMaps=True, bool includeChiralPresence=False)
+2026-11-03 08:24:27,430 INFO Featurizing datapoint 7000
+2026-11-03 08:24:28,387 INFO TIMING: featurizing shard 0 took 8.572 s
+2026-11-03 08:24:28,483 INFO TIMING: dataset construction took 8.724 s
+2026-11-03 08:24:28,483 INFO Loading dataset from disk.
+2026-11-03 08:24:28,513 INFO About to split dataset with ScaffoldSplitter splitter.
+2026-11-03 08:24:28,513 INFO Computing train/valid/test indices
+2026-11-03 08:24:28,527 INFO About to generate scaffolds
+2026-11-03 08:24:28,531 INFO Generating scaffold 0/7823
+2026-11-03 08:24:29,061 INFO Generating scaffold 1000/7823
+2026-11-03 08:24:29,487 INFO Generating scaffold 2000/7823
+2026-11-03 08:24:29,983 INFO Generating scaffold 3000/7823
+2026-11-03 08:24:30,434 INFO Generating scaffold 4000/7823
+2026-11-03 08:24:30,894 INFO Generating scaffold 5000/7823
+2026-11-03 08:24:31,344 INFO Generating scaffold 6000/7823
+2026-11-03 08:24:31,839 INFO Generating scaffold 7000/7823
+2026-11-03 08:24:32,213 INFO About to sort in scaffold sets
+2026-11-03 08:24:32,228 INFO Constructing selection output shard 1
+2026-11-03 08:24:32,230 INFO Selecting from input shard 1/1 for selection output shard 1
+2026-11-03 08:24:32,528 INFO TIMING: dataset construction took 0.300 s
+2026-11-03 08:24:32,528 INFO Loading dataset from disk.
+2026-11-03 08:24:32,551 INFO Constructing selection output shard 1
+2026-11-03 08:24:32,552 INFO Selecting from input shard 1/1 for selection output shard 1
+2026-11-03 08:24:32,660 INFO TIMING: dataset construction took 0.108 s
+2026-11-03 08:24:32,660 INFO Loading dataset from disk.
+2026-11-03 08:24:32,679 INFO Constructing selection output shard 1
+2026-11-03 08:24:32,679 INFO Selecting from input shard 1/1 for selection output shard 1
+2026-11-03 08:24:32,786 INFO TIMING: dataset construction took 0.107 s
+2026-11-03 08:24:32,786 INFO Loading dataset from disk.
+2026-11-03 08:24:32,799 INFO About to transform data.
+2026-11-03 08:24:32,845 INFO split sizes train=6258 valid=782 test=783
+2026-11-03 08:24:37,362 INFO split check {'n_shipped_training_smiles': 6258, 'n_regenerated_train': 6258, 'n_valid': 782, 'n_test': 783, 'metadata_sizes': {'training_size': 6258, 'validation_size': 782, 'test_size': 783}, 'train_overlap': 6258, 'regen_not_in_shipped': 0, 'shipped_not_in_regen': 0, 'test_in_shipped_train': 0}

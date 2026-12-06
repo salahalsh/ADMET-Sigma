@@ -1,0 +1,660 @@
+{
+  "A_clintox_test": {
+    "n_test": 148,
+    "n_cds_withheld_or_failed": 5,
+    "n_approved": 133,
+    "n_failed_tox": 10,
+    "cds": {
+      "comparison": "A approved vs failed-tox",
+      "metric": "cds",
+      "n_good": 133,
+      "n_bad": 10,
+      "median_good": 62.5,
+      "median_bad": 59.5,
+      "iqr_good": [
+        54.2,
+        67.9
+      ],
+      "iqr_bad": [
+        43.3,
+        62.4
+      ],
+      "auroc": 0.6650375939849624,
+      "auroc_95ci": [
+        0.4988627819548872,
+        0.8251973684210526
+      ],
+      "mannwhitney_p_two_sided": 0.08299244013343421,
+      "rank_biserial": 0.33007518796992485
+    },
+    "cds_no_clintox": {
+      "comparison": "A approved vs failed-tox",
+      "metric": "cds_no_clintox",
+      "n_good": 133,
+      "n_bad": 10,
+      "median_good": 63.9,
+      "median_bad": 62.3,
+      "iqr_good": [
+        55.6,
+        69.1
+      ],
+      "iqr_bad": [
+        47.8,
+        64.35
+      ],
+      "auroc": 0.6116541353383459,
+      "auroc_95ci": [
+        0.4075187969924812,
+        0.795874060150376
+      ],
+      "mannwhitney_p_two_sided": 0.24137000402324638,
+      "rank_biserial": 0.2233082706766918
+    },
+    "reference_clintox_model_ct_tox": {
+      "comparison": "A approved vs failed-tox",
+      "metric": "1 - clintox_ct_tox (the model trained on this endpoint)",
+      "n_good": 132,
+      "n_bad": 10,
+      "median_good": 0.9456151786798603,
+      "median_bad": 0.9024788902348352,
+      "iqr_good": [
+        0.922769307014776,
+        0.9723405179020981
+      ],
+      "iqr_bad": [
+        0.8232863798293281,
+        0.9286064758825415
+      ],
+      "auroc": 0.7553030303030305,
+      "auroc_95ci": [
+        0.5613446969696969,
+        0.9143939393939394
+      ],
+      "mannwhitney_p_two_sided": 0.0072962490365715985,
+      "rank_biserial": 0.510606060606061
+    },
+    "dimensions": [
+      {
+        "comparison": "A approved vs failed-tox",
+        "metric": "cds_drug_likeness",
+        "n_good": 133,
+        "n_bad": 10,
+        "median_good": 80.3,
+        "median_bad": 74.15,
+        "iqr_good": [
+          67.2,
+          86.4
+        ],
+        "iqr_bad": [
+          59.425,
+          86.175
+        ],
+        "auroc": 0.5627819548872179,
+        "auroc_95ci": [
+          0.34135338345864663,
+          0.7609210526315788
+        ],
+        "mannwhitney_p_two_sided": 0.5111715326253594,
+        "rank_biserial": 0.12556390977443588,
+        "p_holm_across_dimensions": 1.0
+      },
+      {
+        "comparison": "A approved vs failed-tox",
+        "metric": "cds_metabolic_stability",
+        "n_good": 133,
+        "n_bad": 10,
+        "median_good": 55.0,
+        "median_bad": 47.0,
+        "iqr_good": [
+          50.0,
+          65.0
+        ],
+        "iqr_bad": [
+          40.0,
+          53.75
+        ],
+        "auroc": 0.7157894736842105,
+        "auroc_95ci": [
+          0.5424342105263158,
+          0.8587218045112778
+        ],
+        "mannwhitney_p_two_sided": 0.020479102532604834,
+        "rank_biserial": 0.43157894736842106,
+        "p_holm_across_dimensions": 0.10239551266302417
+      },
+      {
+        "comparison": "A approved vs failed-tox",
+        "metric": "cds_safety_profile",
+        "n_good": 133,
+        "n_bad": 10,
+        "median_good": 45.0,
+        "median_bad": 37.25,
+        "iqr_good": [
+          35.0,
+          57.5
+        ],
+        "iqr_bad": [
+          20.875,
+          44.375
+        ],
+        "auroc": 0.6582706766917292,
+        "auroc_95ci": [
+          0.47969924812030074,
+          0.8233364661654133
+        ],
+        "mannwhitney_p_two_sided": 0.09604745220463705,
+        "rank_biserial": 0.31654135338345846,
+        "p_holm_across_dimensions": 0.3841898088185482
+      },
+      {
+        "comparison": "A approved vs failed-tox",
+        "metric": "cds_permeability",
+        "n_good": 133,
+        "n_bad": 10,
+        "median_good": 50.0,
+        "median_bad": 50.0,
+        "iqr_good": [
+          45.0,
+          55.0
+        ],
+        "iqr_bad": [
+          46.25,
+          53.75
+        ],
+        "auroc": 0.5439849624060149,
+        "auroc_95ci": [
+          0.3732988721804511,
+          0.7214473684210525
+        ],
+        "mannwhitney_p_two_sided": 0.6291085887846558,
+        "rank_biserial": 0.08796992481202981,
+        "p_holm_across_dimensions": 1.0
+      },
+      {
+        "comparison": "A approved vs failed-tox",
+        "metric": "cds_physicochemical",
+        "n_good": 133,
+        "n_bad": 10,
+        "median_good": 90.0,
+        "median_bad": 80.0,
+        "iqr_good": [
+          70.0,
+          90.0
+        ],
+        "iqr_bad": [
+          61.25,
+          87.5
+        ],
+        "auroc": 0.5902255639097744,
+        "auroc_95ci": [
+          0.4052067669172933,
+          0.7684774436090223
+        ],
+        "mannwhitney_p_two_sided": 0.33290164218263674,
+        "rank_biserial": 0.18045112781954886,
+        "p_holm_across_dimensions": 0.9987049265479102
+      }
+    ],
+    "safety_no_clintox": {
+      "comparison": "A approved vs failed-tox",
+      "metric": "cds_safety_no_clintox",
+      "n_good": 133,
+      "n_bad": 10,
+      "median_good": 52.5,
+      "median_bad": 47.25,
+      "iqr_good": [
+        42.0,
+        60.0
+      ],
+      "iqr_bad": [
+        31.125,
+        57.5
+      ],
+      "auroc": 0.5699248120300751,
+      "auroc_95ci": [
+        0.3807612781954888,
+        0.7338345864661653
+      ],
+      "mannwhitney_p_two_sided": 0.4630470549785348,
+      "rank_biserial": 0.1398496240601501
+    }
+  },
+  "B_cds130": {
+    "n": 131,
+    "n_cds_withheld_or_failed": 0,
+    "withheld": [],
+    "cds": {
+      "comparison": "B approved vs withdrawn",
+      "metric": "cds",
+      "n_good": 91,
+      "n_bad": 40,
+      "median_good": 62.7,
+      "median_bad": 57.6,
+      "iqr_good": [
+        51.95,
+        67.45
+      ],
+      "iqr_bad": [
+        49.4,
+        68.9
+      ],
+      "auroc": 0.5472527472527473,
+      "auroc_95ci": [
+        0.4380425824175824,
+        0.6645776098901098
+      ],
+      "mannwhitney_p_two_sided": 0.39138257486947925,
+      "rank_biserial": 0.09450549450549461
+    },
+    "dimensions": [
+      {
+        "comparison": "B approved vs withdrawn",
+        "metric": "cds_drug_likeness",
+        "n_good": 91,
+        "n_bad": 40,
+        "median_good": 80.3,
+        "median_bad": 82.9,
+        "iqr_good": [
+          69.85,
+          87.25
+        ],
+        "iqr_bad": [
+          68.325,
+          89.45
+        ],
+        "auroc": 0.4407967032967033,
+        "auroc_95ci": [
+          0.335570054945055,
+          0.5550892857142857
+        ],
+        "mannwhitney_p_two_sided": 0.2825947067997202,
+        "rank_biserial": -0.11840659340659343,
+        "p_holm_across_dimensions": 0.5651894135994404
+      },
+      {
+        "comparison": "B approved vs withdrawn",
+        "metric": "cds_metabolic_stability",
+        "n_good": 91,
+        "n_bad": 40,
+        "median_good": 50.0,
+        "median_bad": 50.0,
+        "iqr_good": [
+          45.0,
+          60.0
+        ],
+        "iqr_bad": [
+          35.0,
+          55.0
+        ],
+        "auroc": 0.6318681318681318,
+        "auroc_95ci": [
+          0.532551510989011,
+          0.7310645604395604
+        ],
+        "mannwhitney_p_two_sided": 0.015618596778725886,
+        "rank_biserial": 0.2637362637362637,
+        "p_holm_across_dimensions": 0.062474387114903544
+      },
+      {
+        "comparison": "B approved vs withdrawn",
+        "metric": "cds_safety_profile",
+        "n_good": 91,
+        "n_bad": 40,
+        "median_good": 45.0,
+        "median_bad": 37.0,
+        "iqr_good": [
+          32.5,
+          58.75
+        ],
+        "iqr_bad": [
+          12.875,
+          57.0
+        ],
+        "auroc": 0.5928571428571429,
+        "auroc_95ci": [
+          0.47513392857142855,
+          0.7094814560439561
+        ],
+        "mannwhitney_p_two_sided": 0.09115523323987788,
+        "rank_biserial": 0.18571428571428572,
+        "p_holm_across_dimensions": 0.27346569971963364
+      },
+      {
+        "comparison": "B approved vs withdrawn",
+        "metric": "cds_permeability",
+        "n_good": 91,
+        "n_bad": 40,
+        "median_good": 50.0,
+        "median_bad": 55.0,
+        "iqr_good": [
+          45.0,
+          55.0
+        ],
+        "iqr_bad": [
+          50.0,
+          55.0
+        ],
+        "auroc": 0.3447802197802198,
+        "auroc_95ci": [
+          0.25411744505494505,
+          0.4370879120879121
+        ],
+        "mannwhitney_p_two_sided": 0.0028731612450150156,
+        "rank_biserial": -0.31043956043956045,
+        "p_holm_across_dimensions": 0.014365806225075078
+      },
+      {
+        "comparison": "B approved vs withdrawn",
+        "metric": "cds_physicochemical",
+        "n_good": 91,
+        "n_bad": 40,
+        "median_good": 80.0,
+        "median_bad": 85.0,
+        "iqr_good": [
+          65.0,
+          90.0
+        ],
+        "iqr_bad": [
+          68.75,
+          100.0
+        ],
+        "auroc": 0.4756868131868132,
+        "auroc_95ci": [
+          0.37017857142857147,
+          0.5783001373626374
+        ],
+        "mannwhitney_p_two_sided": 0.6550911566607331,
+        "rank_biserial": -0.048626373626373565,
+        "p_holm_across_dimensions": 0.6550911566607331
+      }
+    ],
+    "sensitivity_structure_verified": {
+      "n_excluded": 49,
+      "excluded": [
+        {
+          "name": "Atorvastatin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Digoxin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Zolpidem",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Aripiprazole",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Azithromycin",
+          "structure_check": "smiles_invalid"
+        },
+        {
+          "name": "Doxycycline",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Glipizide",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Colchicine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Simvastatin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Famotidine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Ondansetron",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Loperamide",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Misoprostol",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Loratadine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Meloxicam",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Capecitabine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Anastrozole",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Sildenafil",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Finasteride",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Duloxetine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Escitalopram",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Tadalafil",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Ezetimibe",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Bromfenac",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Pemoline",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Trovafloxacin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Lumiracoxib",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Ximelagatran",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Ebrotidine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Amineptine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Valdecoxib",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Tegaserod",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Sibutramine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Cerivastatin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Mibefradil",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Encainide",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Cisapride",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Grepafloxacin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Thioridazine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Dexfenfluramine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Fenfluramine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Rimonabant",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Rapacuronium",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Temafloxacin",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Nomifensine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Zimelidine",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Alosetron",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Methysergide",
+          "structure_check": "MISMATCH"
+        },
+        {
+          "name": "Pergolide",
+          "structure_check": "MISMATCH"
+        }
+      ],
+      "cds": {
+        "comparison": "B approved vs withdrawn, structure-verified",
+        "metric": "cds",
+        "n_good": 68,
+        "n_bad": 14,
+        "median_good": 63.25,
+        "median_bad": 55.1,
+        "iqr_good": [
+          53.475,
+          67.92500000000001
+        ],
+        "iqr_bad": [
+          49.175,
+          65.4
+        ],
+        "auroc": 0.6029411764705883,
+        "auroc_95ci": [
+          0.4128019957983194,
+          0.7767988445378151
+        ],
+        "mannwhitney_p_two_sided": 0.22949418893154772,
+        "rank_biserial": 0.20588235294117663
+      }
+    },
+    "sensitivity_chembl_withdrawal_record": {
+      "n_withdrawn_with_record": 12,
+      "n_withdrawn_without_record": 28,
+      "cds": {
+        "comparison": "B approved vs withdrawn (ChEMBL withdrawal record)",
+        "metric": "cds",
+        "n_good": 91,
+        "n_bad": 12,
+        "median_good": 62.7,
+        "median_bad": 52.3,
+        "iqr_good": [
+          51.95,
+          67.45
+        ],
+        "iqr_bad": [
+          40.724999999999994,
+          59.95
+        ],
+        "auroc": 0.6634615384615384,
+        "auroc_95ci": [
+          0.461492673992674,
+          0.833356227106227
+        ],
+        "mannwhitney_p_two_sided": 0.0672795494715427,
+        "rank_biserial": 0.32692307692307687
+      }
+    }
+  },
+  "C_time_split": {
+    "n_candidates_novel": 57,
+    "n_scored": 57,
+    "n_withheld_by_domain_gate": 0,
+    "first_approval_years": {
+      "2023": 31,
+      "2024": 26
+    },
+    "max_tanimoto_to_training_median": 0.275,
+    "cds_new_median_iqr": [
+      43.4,
+      30.2,
+      57.9
+    ],
+    "cds_established_median_iqr": [
+      62.7,
+      51.95,
+      67.45
+    ],
+    "cds_category_new": {
+      "moderate": 23,
+      "poor": 19,
+      "good": 11,
+      "very_poor": 4
+    },
+    "pri_category_new": {
+      "moderate": 33,
+      "high": 20,
+      "unreliable": 4
+    },
+    "ad_status_new": {
+      "BORDERLINE": 33,
+      "IN_DOMAIN": 20,
+      "OUT_OF_DOMAIN": 4
+    },
+    "mannwhitney_new_vs_established_p": 3.8615371340908223e-08
+  }
+}

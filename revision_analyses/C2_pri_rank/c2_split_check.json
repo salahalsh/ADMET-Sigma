@@ -1,0 +1,15 @@
+{
+  "n_shipped_training_smiles": 6258,
+  "n_regenerated_train": 6258,
+  "n_valid": 782,
+  "n_test": 783,
+  "metadata_sizes": {
+    "training_size": 6258,
+    "validation_size": 782,
+    "test_size": 783
+  },
+  "train_overlap": 6258,
+  "regen_not_in_shipped": 0,
+  "shipped_not_in_regen": 0,
+  "test_in_shipped_train": 0
+}

@@ -1,0 +1,1405 @@
+D:\myTools\Tool - InsilicoX Project\insilicox_web_app\insilicox\settings.py:58: UserWarning: DJANGO_SECRET_KEY not set! Using locally persisted dev key at D:\myTools\Tool - InsilicoX Project\insilicox_web_app\.django_secret_key. Set DJANGO_SECRET_KEY for production.
+  warnings.warn(
+D:\myTools\Tool - InsilicoX Project\insilicox_env\Lib\site-packages\django\db\backends\utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+<frozen importlib._bootstrap>:488: RuntimeWarning: to-Python converter for class boost::shared_ptr<class RDKit::FilterHierarchyMatcher> already registered; second conversion method ignored.
+D:\myTools\Tool - InsilicoX Project\insilicox_env\Lib\site-packages\deepchem\feat\smiles_tokenizer.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-11-02 13:45:04.558229: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-02 13:45:09.945601: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+wandb: WARNING W&B installed but not logged in.  Run `wandb login` or set the WANDB_API_KEY env variable.
+WARNING:tensorflow:From D:\myTools\Tool - InsilicoX Project\insilicox_env\Lib\site-packages\tensorflow\python\util\deprecation.py:588: calling function (from tensorflow.python.eager.polymorphic_function.polymorphic_function) with experimental_relax_shapes is deprecated and will be removed in a future version.
+Instructions for updating:
+experimental_relax_shapes is deprecated, use reduce_retracing instead
+wandb: WARNING W&B installed but not logged in.  Run `wandb login` or set the WANDB_API_KEY env variable.
+[13:45:24] DEPRECATION WARNING: please use MorganGenerator
+[13:45:26] DEPRECATION WARNING: please use MorganGenerator
+[13:45:26] DEPRECATION WARNING: please use MorganGenerator
+[13:45:27] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] mapped atoms in the reactants were not mapped in the products.
+  unmapped numbers are: 3 
+[13:45:28] mapped atoms in the reactants were not mapped in the products.
+  unmapped numbers are: 2 
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] SMILES Parse Error: unclosed ring for input: 'C[C@@H]1COc2c(N3CCN(C)CC3)c(F)cc4OC(C)(C)C(=O)Nc14'
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] SMILES Parse Error: ring closure 1 duplicates bond between atom 5 and atom 25 for input: 'CC(=O)OC[C@@]1([C@@H]2CC[C@@H]3[C@@H](C(=O)C=C4C[C@@H](O)[C@H](F)C[C@@]34C)[C@H]2F)[C@H]1Cl'
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] Explicit valence for atom # 3 C, 5, is greater than permitted
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] Can't kekulize mol.  Unkekulized atoms: 12 13 14 15 16 17 18 25 26
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] Explicit valence for atom # 3 C, 5, is greater than permitted
+[13:45:28] Explicit valence for atom # 12 C, 5, is greater than permitted
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] Explicit valence for atom # 6 C, 5, is greater than permitted
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:28] DEPRECATION WARNING: please use MorganGenerator
+[13:45:29] DEPRECATION WARNING: please use MorganGenerator
+[13:45:29] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:31] DEPRECATION WARNING: please use MorganGenerator
+[13:45:32] DEPRECATION WARNING: please use MorganGenerator
+[13:45:33] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:34] DEPRECATION WARNING: please use MorganGenerator
+[13:45:36] DEPRECATION WARNING: please use MorganGenerator
+[13:45:36] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:38] DEPRECATION WARNING: please use MorganGenerator
+[13:45:39] DEPRECATION WARNING: please use MorganGenerator
+[13:45:40] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:41] DEPRECATION WARNING: please use MorganGenerator
+[13:45:43] DEPRECATION WARNING: please use MorganGenerator
+[13:45:43] DEPRECATION WARNING: please use MorganGenerator
+[13:45:44] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:45] DEPRECATION WARNING: please use MorganGenerator
+[13:45:46] DEPRECATION WARNING: please use MorganGenerator
+[13:45:46] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:48] DEPRECATION WARNING: please use MorganGenerator
+[13:45:49] DEPRECATION WARNING: please use MorganGenerator
+[13:45:50] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:51] DEPRECATION WARNING: please use MorganGenerator
+[13:45:53] DEPRECATION WARNING: please use MorganGenerator
+[13:45:53] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:54] DEPRECATION WARNING: please use MorganGenerator
+[13:45:56] DEPRECATION WARNING: please use MorganGenerator
+[13:45:56] DEPRECATION WARNING: please use MorganGenerator
+[13:45:57] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:58] DEPRECATION WARNING: please use MorganGenerator
+[13:45:59] DEPRECATION WARNING: please use MorganGenerator
+[13:45:59] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:01] DEPRECATION WARNING: please use MorganGenerator
+[13:46:03] DEPRECATION WARNING: please use MorganGenerator
+[13:46:03] DEPRECATION WARNING: please use MorganGenerator
+[13:46:04] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:05] DEPRECATION WARNING: please use MorganGenerator
+[13:46:06] DEPRECATION WARNING: please use MorganGenerator
+[13:46:06] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:08] DEPRECATION WARNING: please use MorganGenerator
+[13:46:10] DEPRECATION WARNING: please use MorganGenerator
+[13:46:10] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:12] DEPRECATION WARNING: please use MorganGenerator
+[13:46:13] DEPRECATION WARNING: please use MorganGenerator
+[13:46:13] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:15] DEPRECATION WARNING: please use MorganGenerator
+[13:46:16] DEPRECATION WARNING: please use MorganGenerator
+[13:46:17] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:18] DEPRECATION WARNING: please use MorganGenerator
+[13:46:20] DEPRECATION WARNING: please use MorganGenerator
+[13:46:20] DEPRECATION WARNING: please use MorganGenerator
+[13:46:21] DEPRECATION WARNING: please use MorganGenerator
+[13:46:21] DEPRECATION WARNING: please use MorganGenerator
+[13:46:21] DEPRECATION WARNING: please use MorganGenerator
+[13:46:22] DEPRECATION WARNING: please use MorganGenerator
+[13:46:22] DEPRECATION WARNING: please use MorganGenerator
+[13:46:22] DEPRECATION WARNING: please use MorganGenerator
+[13:46:22] DEPRECATION WARNING: please use MorganGenerator
+[13:46:23] DEPRECATION WARNING: please use MorganGenerator
+[13:46:23] DEPRECATION WARNING: please use MorganGenerator
+[13:46:24] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:25] DEPRECATION WARNING: please use MorganGenerator
+[13:46:26] DEPRECATION WARNING: please use MorganGenerator
+[13:46:26] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:28] DEPRECATION WARNING: please use MorganGenerator
+[13:46:29] DEPRECATION WARNING: please use MorganGenerator
+[13:46:30] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:31] DEPRECATION WARNING: please use MorganGenerator
+[13:46:33] DEPRECATION WARNING: please use MorganGenerator
+[13:46:33] DEPRECATION WARNING: please use MorganGenerator
+[13:46:34] DEPRECATION WARNING: please use MorganGenerator
+[13:46:34] DEPRECATION WARNING: please use MorganGenerator
+[13:46:34] DEPRECATION WARNING: please use MorganGenerator
+[13:46:34] DEPRECATION WARNING: please use MorganGenerator
+[13:46:34] DEPRECATION WARNING: please use MorganGenerator
+[13:46:35] DEPRECATION WARNING: please use MorganGenerator
+[13:46:35] DEPRECATION WARNING: please use MorganGenerator
+[13:46:36] DEPRECATION WARNING: please use MorganGenerator
+[13:46:36] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:38] DEPRECATION WARNING: please use MorganGenerator
+[13:46:39] DEPRECATION WARNING: please use MorganGenerator
+[13:46:40] DEPRECATION WARNING: please use MorganGenerator
+[13:46:41] DEPRECATION WARNING: please use MorganGenerator
+[13:46:41] DEPRECATION WARNING: please use MorganGenerator
+[13:46:41] DEPRECATION WARNING: please use MorganGenerator
+[13:46:41] DEPRECATION WARNING: please use MorganGenerator
+[13:46:41] DEPRECATION WARNING: please use MorganGenerator
+[13:46:42] DEPRECATION WARNING: please use MorganGenerator
+[13:46:42] DEPRECATION WARNING: please use MorganGenerator
+[13:46:43] DEPRECATION WARNING: please use MorganGenerator
+[13:46:44] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:45] DEPRECATION WARNING: please use MorganGenerator
+[13:46:47] DEPRECATION WARNING: please use MorganGenerator
+[13:46:47] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:49] DEPRECATION WARNING: please use MorganGenerator
+[13:46:50] DEPRECATION WARNING: please use MorganGenerator
+[13:46:51] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:52] DEPRECATION WARNING: please use MorganGenerator
+[13:46:54] DEPRECATION WARNING: please use MorganGenerator
+[13:46:54] DEPRECATION WARNING: please use MorganGenerator
+[13:46:56] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] Explicit valence for atom # 1 S, 8, is greater than permitted
+[13:46:57] Explicit valence for atom # 1 S, 8, is greater than permitted
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:57] DEPRECATION WARNING: please use MorganGenerator
+[13:46:58] DEPRECATION WARNING: please use MorganGenerator
+[13:46:59] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:00] Explicit valence for atom # 1 S, 8, is greater than permitted
+[13:47:00] Explicit valence for atom # 1 S, 8, is greater than permitted
+[13:47:00] DEPRECATION WARNING: please use MorganGenerator
+[13:47:01] DEPRECATION WARNING: please use MorganGenerator
+[13:47:02] DEPRECATION WARNING: please use MorganGenerator
+[13:47:02] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:04] DEPRECATION WARNING: please use MorganGenerator
+[13:47:06] DEPRECATION WARNING: please use MorganGenerator
+[13:47:06] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:08] DEPRECATION WARNING: please use MorganGenerator
+[13:47:09] DEPRECATION WARNING: please use MorganGenerator
+[13:47:10] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:11] DEPRECATION WARNING: please use MorganGenerator
+[13:47:13] DEPRECATION WARNING: please use MorganGenerator
+[13:47:13] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:14] DEPRECATION WARNING: please use MorganGenerator
+[13:47:16] DEPRECATION WARNING: please use MorganGenerator
+[13:47:16] DEPRECATION WARNING: please use MorganGenerator
+[13:47:17] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:18] DEPRECATION WARNING: please use MorganGenerator
+[13:47:19] DEPRECATION WARNING: please use MorganGenerator
+[13:47:19] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:21] DEPRECATION WARNING: please use MorganGenerator
+[13:47:22] DEPRECATION WARNING: please use MorganGenerator
+[13:47:23] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:24] DEPRECATION WARNING: please use MorganGenerator
+[13:47:25] DEPRECATION WARNING: please use MorganGenerator
+[13:47:26] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:27] DEPRECATION WARNING: please use MorganGenerator
+[13:47:29] DEPRECATION WARNING: please use MorganGenerator
+[13:47:29] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:30] DEPRECATION WARNING: please use MorganGenerator
+[13:47:32] DEPRECATION WARNING: please use MorganGenerator
+[13:47:32] DEPRECATION WARNING: please use MorganGenerator
+[13:47:33] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:34] DEPRECATION WARNING: please use MorganGenerator
+[13:47:35] DEPRECATION WARNING: please use MorganGenerator
+[13:47:36] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:37] DEPRECATION WARNING: please use MorganGenerator
+[13:47:39] DEPRECATION WARNING: please use MorganGenerator
+[13:47:39] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:40] DEPRECATION WARNING: please use MorganGenerator
+[13:47:41] DEPRECATION WARNING: please use MorganGenerator
+[13:47:42] DEPRECATION WARNING: please use MorganGenerator
+[13:47:42] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:44] DEPRECATION WARNING: please use MorganGenerator
+[13:47:45] DEPRECATION WARNING: please use MorganGenerator
+[13:47:45] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:47] DEPRECATION WARNING: please use MorganGenerator
+[13:47:48] DEPRECATION WARNING: please use MorganGenerator
+[13:47:48] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:50] DEPRECATION WARNING: please use MorganGenerator
+[13:47:51] DEPRECATION WARNING: please use MorganGenerator
+[13:47:52] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:53] DEPRECATION WARNING: please use MorganGenerator
+[13:47:55] DEPRECATION WARNING: please use MorganGenerator
+[13:47:55] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:57] DEPRECATION WARNING: please use MorganGenerator
+[13:47:58] DEPRECATION WARNING: please use MorganGenerator
+[13:47:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:00] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:01] DEPRECATION WARNING: please use MorganGenerator
+[13:48:02] DEPRECATION WARNING: please use MorganGenerator
+[13:48:02] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:04] DEPRECATION WARNING: please use MorganGenerator
+[13:48:06] DEPRECATION WARNING: please use MorganGenerator
+[13:48:06] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:08] DEPRECATION WARNING: please use MorganGenerator
+[13:48:10] DEPRECATION WARNING: please use MorganGenerator
+[13:48:10] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:12] DEPRECATION WARNING: please use MorganGenerator
+[13:48:13] DEPRECATION WARNING: please use MorganGenerator
+[13:48:14] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:15] DEPRECATION WARNING: please use MorganGenerator
+[13:48:17] DEPRECATION WARNING: please use MorganGenerator
+[13:48:17] DEPRECATION WARNING: please use MorganGenerator
+[13:48:18] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:19] DEPRECATION WARNING: please use MorganGenerator
+[13:48:20] DEPRECATION WARNING: please use MorganGenerator
+[13:48:20] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:22] DEPRECATION WARNING: please use MorganGenerator
+[13:48:23] DEPRECATION WARNING: please use MorganGenerator
+[13:48:24] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:25] DEPRECATION WARNING: please use MorganGenerator
+[13:48:27] DEPRECATION WARNING: please use MorganGenerator
+[13:48:27] DEPRECATION WARNING: please use MorganGenerator
+[13:48:28] DEPRECATION WARNING: please use MorganGenerator
+[13:48:28] DEPRECATION WARNING: please use MorganGenerator
+[13:48:28] DEPRECATION WARNING: please use MorganGenerator
+[13:48:28] DEPRECATION WARNING: please use MorganGenerator
+[13:48:28] DEPRECATION WARNING: please use MorganGenerator
+[13:48:29] DEPRECATION WARNING: please use MorganGenerator
+[13:48:29] DEPRECATION WARNING: please use MorganGenerator
+[13:48:30] DEPRECATION WARNING: please use MorganGenerator
+[13:48:30] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:32] DEPRECATION WARNING: please use MorganGenerator
+[13:48:33] DEPRECATION WARNING: please use MorganGenerator
+[13:48:34] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:35] DEPRECATION WARNING: please use MorganGenerator
+[13:48:37] DEPRECATION WARNING: please use MorganGenerator
+[13:48:37] DEPRECATION WARNING: please use MorganGenerator
+[13:48:38] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:39] DEPRECATION WARNING: please use MorganGenerator
+[13:48:40] DEPRECATION WARNING: please use MorganGenerator
+[13:48:40] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:42] DEPRECATION WARNING: please use MorganGenerator
+[13:48:44] DEPRECATION WARNING: please use MorganGenerator
+[13:48:44] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:45] DEPRECATION WARNING: please use MorganGenerator
+[13:48:47] DEPRECATION WARNING: please use MorganGenerator
+[13:48:47] DEPRECATION WARNING: please use MorganGenerator
+[13:48:48] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:49] DEPRECATION WARNING: please use MorganGenerator
+[13:48:50] DEPRECATION WARNING: please use MorganGenerator
+[13:48:51] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:52] DEPRECATION WARNING: please use MorganGenerator
+[13:48:54] DEPRECATION WARNING: please use MorganGenerator
+[13:48:54] DEPRECATION WARNING: please use MorganGenerator
+[13:48:55] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:56] DEPRECATION WARNING: please use MorganGenerator
+[13:48:57] DEPRECATION WARNING: please use MorganGenerator
+[13:48:57] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+Invalid SMILES for metabolite prediction: CC(C)c1c(C)nn(-c2ccc(C3CCC(c4cnc5ccc(-c6ccc7c(c6)C(=O)N(C6CCC(=O)NC6=O)C7=O)nn5c4)CC3)cc2)c1=O
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] Can't kekulize mol.  Unkekulized atoms: 3 4 6
+[13:48:59] DEPRECATION WARNING: please use MorganGenerator
+[13:49:01] DEPRECATION WARNING: please use MorganGenerator
+[13:49:01] DEPRECATION WARNING: please use MorganGenerator
+[13:49:02] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+Invalid SMILES for metabolite prediction: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:03] SMILES Parse Error: check for mistakes around position 7:
+[13:49:03] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:03] ~~~~~~^
+[13:49:03] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+Invalid SMILES for metabolite prediction: CC1(C)CCC(=C(c2ccc(Cl)cc2)c2ccc(cc2)-c2noc(-c3cc(NS(=O)(=O)c4ccc(NCC5CCOCC5)c(c4)[N+](=O)[O-])c(c3)C(F)(F)F)n2)CC1
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] Can't kekulize mol.  Unkekulized atoms: 24 25 26 48 49
+[13:49:03] DEPRECATION WARNING: please use MorganGenerator
+[13:49:04] DEPRECATION WARNING: please use MorganGenerator
+[13:49:05] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:06] DEPRECATION WARNING: please use MorganGenerator
+[13:49:08] DEPRECATION WARNING: please use MorganGenerator
+[13:49:08] DEPRECATION WARNING: please use MorganGenerator
+[13:49:09] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+Invalid SMILES for metabolite prediction: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: extra open parentheses while parsing: COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1
+[13:49:10] SMILES Parse Error: check for mistakes around position 7:
+[13:49:10] COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O
+[13:49:10] ~~~~~~^
+[13:49:10] SMILES Parse Error: Failed parsing SMILES 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1' for input: 'COC1CC(CCC(=O)C(OC)CC(CC=CC=CC(OC)C(OC(=O)C(C)CC(=O)C(C)CC=CC1O)C)CC(O)C(=O)C(C)CC(C)C(OC1OC(C)CC(C1O)N(C)C)C(C)CC1CCC(=O)O1'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+Invalid SMILES for metabolite prediction: COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] SMILES Parse Error: unclosed ring for input: 'COC1CC(CCC1=O)CC(CC=CC1OC(=O)C(C)CC(=O)C(OC)CC(CC=CC(C)C(OC1OC(C)CC(O)C1)C(C)CC=CC1CCC(C(=O)O1)O)O)OC'
+[13:49:10] DEPRECATION WARNING: please use MorganGenerator
+[13:49:11] DEPRECATION WARNING: please use MorganGenerator
+[13:49:11] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+Invalid SMILES for metabolite prediction: OC1CC(O)C(OC2C(O)C(O)C(CO)OC2Oc2cc3cc(Oc4cc5CC(NC(=O)C(CC(N)=O)NC(=O)C4O)C(=O)N(C5O)c4cc(O)c(c(Cl)c4)c4cc(cc(Cl)c4O)-c4cc3c(O)c(c42)O)c1O)O
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] Can't kekulize mol.  Unkekulized atoms: 18 19 20 21 22 24 25 26 47 48 49 51 52 54 55 56 57 58 59 61 63 64 65 66 68 69 71
+[13:49:13] DEPRECATION WARNING: please use MorganGenerator
+[13:49:14] DEPRECATION WARNING: please use MorganGenerator
+[13:49:15] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:16] DEPRECATION WARNING: please use MorganGenerator
+[13:49:18] DEPRECATION WARNING: please use MorganGenerator
+[13:49:18] DEPRECATION WARNING: please use MorganGenerator
+[13:49:19] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:20] DEPRECATION WARNING: please use MorganGenerator
+[13:49:21] DEPRECATION WARNING: please use MorganGenerator
+[13:49:21] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:23] DEPRECATION WARNING: please use MorganGenerator
+[13:49:24] DEPRECATION WARNING: please use MorganGenerator
+[13:49:25] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:26] DEPRECATION WARNING: please use MorganGenerator
+[13:49:28] DEPRECATION WARNING: please use MorganGenerator
+[13:49:28] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:29] DEPRECATION WARNING: please use MorganGenerator
+[13:49:31] DEPRECATION WARNING: please use MorganGenerator
+[13:49:31] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:33] DEPRECATION WARNING: please use MorganGenerator
+[13:49:34] DEPRECATION WARNING: please use MorganGenerator
+[13:49:34] DEPRECATION WARNING: please use MorganGenerator
+[13:49:35] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:36] DEPRECATION WARNING: please use MorganGenerator
+[13:49:37] DEPRECATION WARNING: please use MorganGenerator
+[13:49:37] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:39] DEPRECATION WARNING: please use MorganGenerator
+[13:49:41] DEPRECATION WARNING: please use MorganGenerator
+[13:49:41] DEPRECATION WARNING: please use MorganGenerator
+[13:49:42] DEPRECATION WARNING: please use MorganGenerator
+[13:49:42] DEPRECATION WARNING: please use MorganGenerator
+[13:49:43] DEPRECATION WARNING: please use MorganGenerator
+[13:49:43] DEPRECATION WARNING: please use MorganGenerator
+[13:49:43] DEPRECATION WARNING: please use MorganGenerator
+[13:49:43] DEPRECATION WARNING: please use MorganGenerator
+[13:49:43] DEPRECATION WARNING: please use MorganGenerator
+[13:49:44] DEPRECATION WARNING: please use MorganGenerator
+[13:49:44] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:46] DEPRECATION WARNING: please use MorganGenerator
+[13:49:47] DEPRECATION WARNING: please use MorganGenerator
+[13:49:47] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:49] DEPRECATION WARNING: please use MorganGenerator
+[13:49:50] DEPRECATION WARNING: please use MorganGenerator
+[13:49:51] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:52] DEPRECATION WARNING: please use MorganGenerator
+[13:49:53] DEPRECATION WARNING: please use MorganGenerator
+[13:49:54] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:55] DEPRECATION WARNING: please use MorganGenerator
+[13:49:57] DEPRECATION WARNING: please use MorganGenerator
+[13:49:57] DEPRECATION WARNING: please use MorganGenerator
+[13:49:58] DEPRECATION WARNING: please use MorganGenerator
+[13:49:58] DEPRECATION WARNING: please use MorganGenerator
+[13:49:58] DEPRECATION WARNING: please use MorganGenerator
+[13:49:58] DEPRECATION WARNING: please use MorganGenerator
+[13:49:58] DEPRECATION WARNING: please use MorganGenerator
+[13:49:59] DEPRECATION WARNING: please use MorganGenerator
+[13:49:59] DEPRECATION WARNING: please use MorganGenerator
+[13:50:00] DEPRECATION WARNING: please use MorganGenerator
+[13:50:00] DEPRECATION WARNING: please use MorganGenerator
+[13:50:01] DEPRECATION WARNING: please use MorganGenerator
+[13:50:02] DEPRECATION WARNING: please use MorganGenerator
+[13:50:02] DEPRECATION WARNING: please use MorganGenerator
+[13:50:02] DEPRECATION WARNING: please use MorganGenerator
+[13:50:02] DEPRECATION WARNING: please use MorganGenerator
+[13:50:02] DEPRECATION WARNING: please use MorganGenerator
+{
+ "pri38_all": {
+  "n": 38,
+  "category_counts": {
+   "high": 37,
+   "moderate": 1
+  },
+  "pri_score": {
+   "mean": 0.7709999999999999,
+   "sd": 0.04106709737108878,
+   "min": 0.6838,
+   "max": 0.8286,
+   "n": 38
+  },
+  "pri_ad_component": {
+   "mean": 0.7927868421052633,
+   "sd": 0.10404208132796786,
+   "min": 0.5403,
+   "max": 0.935,
+   "n": 38
+  },
+  "pri_ensemble_component": {
+   "mean": 0.9488131578947367,
+   "sd": 0.03166340859434172,
+   "min": 0.8756,
+   "max": 0.9857,
+   "n": 38
+  },
+  "pri_conformal_component": {
+   "mean": 0.9304500000000001,
+   "sd": 0.09018100941694687,
+   "min": 0.6429,
+   "max": 1.0,
+   "n": 38
+  },
+  "pri_performance_component": {
+   "mean": 0.4395,
+   "sd": 0.0,
+   "min": 0.4395,
+   "max": 0.4395,
+   "n": 38
+  }
+ },
+ "pri38_by_group": {
+  "approved": {
+   "n": 25,
+   "category_counts": {
+    "high": 25
+   },
+   "pri_score": {
+    "mean": 0.785892,
+    "sd": 0.037963962297596576,
+    "min": 0.7076,
+    "max": 0.8286,
+    "n": 25
+   },
+   "pri_ad_component": {
+    "mean": 0.838388,
+    "sd": 0.09512846279286413,
+    "min": 0.5403,
+    "max": 0.935,
+    "n": 25
+   },
+   "pri_ensemble_component": {
+    "mean": 0.9551560000000001,
+    "sd": 0.032118933668476596,
+    "min": 0.8756,
+    "max": 0.9857,
+    "n": 25
+   },
+   "pri_conformal_component": {
+    "mean": 0.928568,
+    "sd": 0.09449427107855093,
+    "min": 0.6429,
+    "max": 1.0,
+    "n": 25
+   },
+   "pri_performance_component": {
+    "mean": 0.4395,
+    "sd": 0.0,
+    "min": 0.4395,
+    "max": 0.4395,
+    "n": 25
+   }
+  },
+  "withdrawn": {
+   "n": 13,
+   "category_counts": {
+    "moderate": 1,
+    "high": 12
+   },
+   "pri_score": {
+    "mean": 0.7423615384615385,
+    "sd": 0.031096691637041252,
+    "min": 0.6838,
+    "max": 0.796,
+    "n": 13
+   },
+   "pri_ad_component": {
+    "mean": 0.7050923076923077,
+    "sd": 0.05112793531163537,
+    "min": 0.6259,
+    "max": 0.81,
+    "n": 13
+   },
+   "pri_ensemble_component": {
+    "mean": 0.9366153846153845,
+    "sd": 0.027982311262469795,
+    "min": 0.886,
+    "max": 0.978,
+    "n": 13
+   },
+   "pri_conformal_component": {
+    "mean": 0.9340692307692305,
+    "sd": 0.08482722032279678,
+    "min": 0.7143,
+    "max": 1.0,
+    "n": 13
+   },
+   "pri_performance_component": {
+    "mean": 0.4394999999999999,
+    "sd": 1.1555567610933196e-16,
+    "min": 0.4395,
+    "max": 0.4395,
+    "n": 13
+   }
+  }
+ },
+ "pri50_by_class": {
+  "CLASS_A_ESTABLISHED": {
+   "n": 15,
+   "category_counts": {
+    "high": 15
+   },
+   "pri_score": {
+    "mean": 0.7919666666666667,
+    "sd": 0.039058393403186675,
+    "min": 0.7109,
+    "max": 0.8286,
+    "n": 15
+   },
+   "pri_ad_component": {
+    "mean": 0.8647933333333334,
+    "sd": 0.07583589864839424,
+    "min": 0.6447,
+    "max": 0.935,
+    "n": 15
+   },
+   "pri_ensemble_component": {
+    "mean": 0.9477866666666669,
+    "sd": 0.03797384187393561,
+    "min": 0.8756,
+    "max": 0.9839,
+    "n": 15
+   },
+   "pri_conformal_component": {
+    "mean": 0.9285666666666667,
+    "sd": 0.08100408866811837,
+    

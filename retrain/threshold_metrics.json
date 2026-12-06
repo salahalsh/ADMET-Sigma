@@ -1,0 +1,282 @@
+{
+  "tox21": {
+    "per_task": {
+      "NR-AR": {
+        "threshold": 0.30857497561737823,
+        "at_half": {
+          "sensitivity": 0.37037037037037035,
+          "specificity": 0.9912790697674418,
+          "balanced_accuracy": 0.6808247200689062,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.4074074074074074,
+          "specificity": 0.9709302325581395,
+          "balanced_accuracy": 0.6891688199827735,
+          "all_one_class": false
+        },
+        "n_test": 715,
+        "n_positive": 27,
+        "positive_rate": 0.03776223776223776
+      },
+      "NR-AR-LBD": {
+        "threshold": 0.040784815030797665,
+        "at_half": {
+          "sensitivity": 0.3684210526315789,
+          "specificity": 0.9867768595041322,
+          "balanced_accuracy": 0.6775989560678556,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.47368421052631576,
+          "specificity": 0.9107438016528926,
+          "balanced_accuracy": 0.6922140060896042,
+          "all_one_class": false
+        },
+        "n_test": 624,
+        "n_positive": 19,
+        "positive_rate": 0.030448717948717948
+      },
+      "NR-AhR": {
+        "threshold": 0.18462669179356636,
+        "at_half": {
+          "sensitivity": 0.2608695652173913,
+          "specificity": 0.9608938547486033,
+          "balanced_accuracy": 0.6108817099829973,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.6521739130434783,
+          "specificity": 0.8119180633147114,
+          "balanced_accuracy": 0.7320459881790948,
+          "all_one_class": false
+        },
+        "n_test": 629,
+        "n_positive": 92,
+        "positive_rate": 0.14626391096979333
+      },
+      "NR-Aromatase": {
+        "threshold": 0.04072233097879538,
+        "at_half": {
+          "sensitivity": 0.14893617021276595,
+          "specificity": 0.9894957983193278,
+          "balanced_accuracy": 0.5692159842660469,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.6170212765957447,
+          "specificity": 0.657563025210084,
+          "balanced_accuracy": 0.6372921509029144,
+          "all_one_class": false
+        },
+        "n_test": 523,
+        "n_positive": 47,
+        "positive_rate": 0.08986615678776291
+      },
+      "NR-ER": {
+        "threshold": 0.13325611125164127,
+        "at_half": {
+          "sensitivity": 0.17142857142857143,
+          "specificity": 0.9793388429752066,
+          "balanced_accuracy": 0.575383707201889,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5142857142857142,
+          "specificity": 0.6962809917355371,
+          "balanced_accuracy": 0.6052833530106256,
+          "all_one_class": false
+        },
+        "n_test": 554,
+        "n_positive": 70,
+        "positive_rate": 0.1263537906137184
+      },
+      "NR-ER-LBD": {
+        "threshold": 0.03653507567741797,
+        "at_half": {
+          "sensitivity": 0.14285714285714285,
+          "specificity": 0.9810126582278481,
+          "balanced_accuracy": 0.5619349005424955,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5238095238095238,
+          "specificity": 0.6661392405063291,
+          "balanced_accuracy": 0.5949743821579265,
+          "all_one_class": false
+        },
+        "n_test": 653,
+        "n_positive": 21,
+        "positive_rate": 0.03215926493108729
+      },
+      "NR-PPAR-gamma": {
+        "threshold": 0.04343120264912965,
+        "at_half": {
+          "sensitivity": 0.045454545454545456,
+          "specificity": 0.9927667269439421,
+          "balanced_accuracy": 0.5191106361992438,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.36363636363636365,
+          "specificity": 0.895117540687161,
+          "balanced_accuracy": 0.6293769521617623,
+          "all_one_class": false
+        },
+        "n_test": 575,
+        "n_positive": 22,
+        "positive_rate": 0.03826086956521739
+      },
+      "SR-ARE": {
+        "threshold": 0.169643405547745,
+        "at_half": {
+          "sensitivity": 0.11864406779661017,
+          "specificity": 0.9476584022038568,
+          "balanced_accuracy": 0.5331512350002334,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5677966101694916,
+          "specificity": 0.6666666666666666,
+          "balanced_accuracy": 0.6172316384180792,
+          "all_one_class": false
+        },
+        "n_test": 481,
+        "n_positive": 118,
+        "positive_rate": 0.24532224532224534
+      },
+      "SR-ATAD5": {
+        "threshold": 0.03348527443519237,
+        "at_half": {
+          "sensitivity": 0.030303030303030304,
+          "specificity": 0.9874804381846636,
+          "balanced_accuracy": 0.5088917342438469,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5454545454545454,
+          "specificity": 0.7527386541471048,
+          "balanced_accuracy": 0.6490965998008251,
+          "all_one_class": false
+        },
+        "n_test": 672,
+        "n_positive": 33,
+        "positive_rate": 0.049107142857142856
+      },
+      "SR-HSE": {
+        "threshold": 0.06284993376974671,
+        "at_half": {
+          "sensitivity": 0.1276595744680851,
+          "specificity": 0.9923809523809524,
+          "balanced_accuracy": 0.5600202634245187,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5319148936170213,
+          "specificity": 0.7904761904761904,
+          "balanced_accuracy": 0.6611955420466058,
+          "all_one_class": false
+        },
+        "n_test": 572,
+        "n_positive": 47,
+        "positive_rate": 0.08216783216783216
+      },
+      "SR-MMP": {
+        "threshold": 0.2004805976225844,
+        "at_half": {
+          "sensitivity": 0.23958333333333334,
+          "specificity": 0.9693396226415094,
+          "balanced_accuracy": 0.6044614779874213,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.5416666666666666,
+          "specificity": 0.8207547169811321,
+          "balanced_accuracy": 0.6812106918238994,
+          "all_one_class": false
+        },
+        "n_test": 520,
+        "n_positive": 96,
+        "positive_rate": 0.18461538461538463
+      },
+      "SR-p53": {
+        "threshold": 0.04034537109153663,
+        "at_half": {
+          "sensitivity": 0.125,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5625,
+          "all_one_class": false
+        },
+        "at_threshold": {
+          "sensitivity": 0.75,
+          "specificity": 0.5967741935483871,
+          "balanced_accuracy": 0.6733870967741935,
+          "all_one_class": false
+        },
+        "n_test": 630,
+        "n_positive": 72,
+        "positive_rate": 0.11428571428571428
+      }
+    },
+    "mean_balanced_accuracy_at_half": 0.5803312770821213,
+    "mean_balanced_accuracy_at_threshold": 0.6552064351123588,
+    "best_task": {
+      "task": "NR-AhR",
+      "auc": 0.8154602866164683
+    },
+    "worst_task": {
+      "task": "NR-ER-LBD",
+      "auc": 0.6243972272453284
+    }
+  },
+  "clintox": {
+    "per_task": {
+      "FDA_APPROVED": {
+        "threshold": 0.9530784531421508,
+        "at_half": {
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "balanced_accuracy": 0.5,
+          "all_one_class": true
+        },
+        "at_threshold": {
+          "sensitivity": 0.5755395683453237,
+          "specificity": 0.7777777777777778,
+          "balanced_accuracy": 0.6766586730615507,
+          "all_one_class": false
+        },
+        "n_test": 148,
+        "n_positive": 139,
+        "positive_rate": 0.9391891891891891
+      },
+      "CT_TOX": {
+        "threshold": 0.07204995425980047,
+        "at_half": {
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "all_one_class": true
+        },
+        "at_threshold": {
+          "sensitivity": 0.7,
+          "specificity": 0.717391304347826,
+          "balanced_accuracy": 0.708695652173913,
+          "all_one_class": false
+        },
+        "n_test": 148,
+        "n_positive": 10,
+        "positive_rate": 0.06756756756756757
+      }
+    },
+    "mean_balanced_accuracy_at_half": 0.5,
+    "mean_balanced_accuracy_at_threshold": 0.6926771626177318,
+    "best_task": {
+      "task": "CT_TOX",
+      "auc": 0.755072463768116
+    },
+    "worst_task": {
+      "task": "FDA_APPROVED",
+      "auc": 0.7474020783373301
+    }
+  }
+}

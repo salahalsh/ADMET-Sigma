@@ -1,0 +1,62 @@
+{
+  "Troglitazone": {
+    "smiles": "CC1=C(C2=C(CCC(O2)(C)COC3=CC=C(C=C3)CC4C(=O)NC(=O)S4)C(=C1O)C)C",
+    "liver_aop_confidence": 0.51,
+    "liver_pathway": "AOP:25",
+    "n_triggered_total": 2,
+    "pathways_detailed": [
+      {
+        "id": "AOP:25",
+        "organ": "liver",
+        "confidence": 0.51,
+        "name": "Mitochondrial dysfunction leading to liver injury"
+      },
+      {
+        "id": "AOP:NEPHRO_ROS",
+        "organ": "kidney",
+        "confidence": 0.45,
+        "name": "Reactive oxygen species generation leading to glomerular injury"
+      }
+    ],
+    "ad_status": "IN_DOMAIN"
+  },
+  "Acetaminophen": {
+    "smiles": "CC(=O)Nc1ccc(O)cc1",
+    "liver_aop_confidence": 0.0,
+    "liver_pathway": null,
+    "n_triggered_total": 0,
+    "pathways_detailed": [],
+    "ad_status": "IN_DOMAIN"
+  },
+  "Isoniazid": {
+    "smiles": "C1=CN=CC=C1C(=O)NN",
+    "liver_aop_confidence": 0.635,
+    "liver_pathway": "AOP:57",
+    "n_triggered_total": 1,
+    "pathways_detailed": [
+      {
+        "id": "AOP:57",
+        "organ": "liver",
+        "confidence": 0.635,
+        "name": "AhR activation leading to hepatic steatosis"
+      }
+    ],
+    "ad_status": "IN_DOMAIN"
+  },
+  "Aspirin": {
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "liver_aop_confidence": 0.0,
+    "liver_pathway": null,
+    "n_triggered_total": 0,
+    "pathways_detailed": [],
+    "ad_status": "IN_DOMAIN"
+  },
+  "Metformin": {
+    "smiles": "CN(C)C(=N)N=C(N)N",
+    "liver_aop_confidence": 0.0,
+    "liver_pathway": null,
+    "n_triggered_total": 0,
+    "pathways_detailed": [],
+    "ad_status": "IN_DOMAIN"
+  }
+}

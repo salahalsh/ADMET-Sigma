@@ -1,0 +1,324 @@
+{
+  "task": "NR-AhR",
+  "task_auc_roc": 0.8154602866164683,
+  "featurization": {
+    "type": "ECFP4",
+    "radius": 2,
+    "n_bits": 2048
+  },
+  "reproduces_deposited_fingerprints": true,
+  "training_set": {
+    "n_molecules_featurized": 6258,
+    "n_labelled_for_task": 5294,
+    "n_active": 589,
+    "n_inactive": 4705,
+    "base_active_rate": 0.1113
+  },
+  "caveats": [
+    "Gini importance is direction-agnostic; direction comes from the enrichment columns, not the importance.",
+    "An ECFP4 bit is a hashed atom environment and can collide; n_distinct_environments reports the collision count.",
+    "Importances are from the Random Forest only. The deployed prediction averages RF and Gradient Boosting."
+  ],
+  "top_bits": [
+    {
+      "bit": 1750,
+      "gini_importance": 0.02989,
+      "n_molecules_with_bit": 3058,
+      "actives_with_bit": 492,
+      "inactives_with_bit": 1987,
+      "active_rate_bit_set": 0.1985,
+      "active_rate_bit_unset": 0.0345,
+      "enrichment_vs_unset": 5.76,
+      "n_distinct_environments": 6,
+      "top_environments": [
+        {
+          "smiles": "ccc",
+          "count": 9959
+        },
+        {
+          "smiles": "ccc(oc)c(c)c",
+          "count": 4
+        },
+        {
+          "smiles": "C[C@@H](O)CC(C)(C)C",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "bit": 1380,
+      "gini_importance": 0.02947,
+      "n_molecules_with_bit": 4094,
+      "actives_with_bit": 568,
+      "inactives_with_bit": 2762,
+      "active_rate_bit_set": 0.1706,
+      "active_rate_bit_unset": 0.0107,
+      "enrichment_vs_unset": 15.95,
+      "n_distinct_environments": 12,
+      "top_environments": [
+        {
+          "smiles": "[C](arom)",
+          "count": 12356
+        },
+        {
+          "smiles": "[C]",
+          "count": 1545
+        },
+        {
+          "smiles": "C[C@H](C)O",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "bit": 1873,
+      "gini_importance": 0.02749,
+      "n_molecules_with_bit": 3890,
+      "actives_with_bit": 548,
+      "inactives_with_bit": 2608,
+      "active_rate_bit_set": 0.1736,
+      "active_rate_bit_unset": 0.0192,
+      "enrichment_vs_unset": 9.05,
+      "n_distinct_environments": 13,
+      "top_environments": [
+        {
+          "smiles": "[C](arom)",
+          "count": 17862
+        },
+        {
+          "smiles": "[C]",
+          "count": 557
+        },
+        {
+          "smiles": "C=CC(=O)C=C",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "bit": 875,
+      "gini_importance": 0.01866,
+      "n_molecules_with_bit": 1448,
+      "actives_with_bit": 286,
+      "inactives_with_bit": 859,
+      "active_rate_bit_set": 0.2498,
+      "active_rate_bit_unset": 0.073,
+      "enrichment_vs_unset": 3.42,
+      "n_distinct_environments": 7,
+      "top_environments": [
+        {
+          "smiles": "ccc",
+          "count": 2141
+        },
+        {
+          "smiles": "CC(=O)NC(C)C",
+          "count": 7
+        },
+        {
+          "smiles": "cc(c)N(C(c)=O)C(C)C",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bit": 1457,
+      "gini_importance": 0.01663,
+      "n_molecules_with_bit": 449,
+      "actives_with_bit": 133,
+      "inactives_with_bit": 225,
+      "active_rate_bit_set": 0.3715,
+      "active_rate_bit_unset": 0.0924,
+      "enrichment_vs_unset": 4.02,
+      "n_distinct_environments": 15,
+      "top_environments": [
+        {
+          "smiles": "cN",
+          "count": 494
+        },
+        {
+          "smiles": "CC(C)C",
+          "count": 11
+        },
+        {
+          "smiles": "CCOS",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "bit": 1855,
+      "gini_importance": 0.01144,
+      "n_molecules_with_bit": 436,
+      "actives_with_bit": 124,
+      "inactives_with_bit": 214,
+      "active_rate_bit_set": 0.3669,
+      "active_rate_bit_unset": 0.0938,
+      "enrichment_vs_unset": 3.91,
+      "n_distinct_environments": 9,
+      "top_environments": [
+        {
+          "smiles": "cnc",
+          "count": 398
+        },
+        {
+          "smiles": "cc(c)c",
+          "count": 222
+        },
+        {
+          "smiles": "CC(C)=O",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "bit": 1171,
+      "gini_importance": 0.01087,
+      "n_molecules_with_bit": 947,
+      "actives_with_bit": 166,
+      "inactives_with_bit": 569,
+      "active_rate_bit_set": 0.2259,
+      "active_rate_bit_unset": 0.0928,
+      "enrichment_vs_unset": 2.43,
+      "n_distinct_environments": 16,
+      "top_environments": [
+        {
+          "smiles": "[N]",
+          "count": 1161
+        },
+        {
+          "smiles": "CC(c)C",
+          "count": 17
+        },
+        {
+          "smiles": "CC(c)(C)CCN",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "bit": 80,
+      "gini_importance": 0.01067,
+      "n_molecules_with_bit": 3601,
+      "actives_with_bit": 201,
+      "inactives_with_bit": 2830,
+      "active_rate_bit_set": 0.0663,
+      "active_rate_bit_unset": 0.1715,
+      "enrichment_vs_unset": 0.39,
+      "n_distinct_environments": 9,
+      "top_environments": [
+        {
+          "smiles": "[C]",
+          "count": 14069
+        },
+        {
+          "smiles": "CC[C@@H](O)CC",
+          "count": 7
+        },
+        {
+          "smiles": "cS(=O)(=O)Nc(n)n",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "bit": 1088,
+      "gini_importance": 0.00845,
+      "n_molecules_with_bit": 1844,
+      "actives_with_bit": 279,
+      "inactives_with_bit": 1228,
+      "active_rate_bit_set": 0.1851,
+      "active_rate_bit_unset": 0.0819,
+      "enrichment_vs_unset": 2.26,
+      "n_distinct_environments": 17,
+      "top_environments": [
+        {
+          "smiles": "ccc",
+          "count": 4802
+        },
+        {
+          "smiles": "cC(=O)O",
+          "count": 27
+        },
+        {
+          "smiles": "CC(=O)O",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "bit": 1199,
+      "gini_importance": 0.00786,
+      "n_molecules_with_bit": 1411,
+      "actives_with_bit": 224,
+      "inactives_with_bit": 924,
+      "active_rate_bit_set": 0.1951,
+      "active_rate_bit_unset": 0.088,
+      "enrichment_vs_unset": 2.22,
+      "n_distinct_environments": 9,
+      "top_environments": [
+        {
+          "smiles": "ccccc",
+          "count": 3309
+        },
+        {
+          "smiles": "C[C@@](C)(C)OC(C)=O",
+          "count": 10
+        },
+        {
+          "smiles": "CCC(CO)(CO)CO",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "bit": 378,
+      "gini_importance": 0.00666,
+      "n_molecules_with_bit": 776,
+      "actives_with_bit": 140,
+      "inactives_with_bit": 483,
+      "active_rate_bit_set": 0.2247,
+      "active_rate_bit_unset": 0.0961,
+      "enrichment_vs_unset": 2.34,
+      "n_distinct_environments": 11,
+      "top_environments": [
+        {
+          "smiles": "[N](arom)",
+          "count": 994
+        },
+        {
+          "smiles": "[Si]",
+          "count": 71
+        },
+        {
+          "smiles": "[N]",
+          "count": 62
+        }
+      ]
+    },
+    {
+      "bit": 1357,
+      "gini_importance": 0.00655,
+      "n_molecules_with_bit": 321,
+      "actives_with_bit": 81,
+      "inactives_with_bit": 152,
+      "active_rate_bit_set": 0.3476,
+      "active_rate_bit_unset": 0.1004,
+      "enrichment_vs_unset": 3.46,
+      "n_distinct_environments": 11,
+      "top_environments": [
+        {
+          "smiles": "cc(c)c",
+          "count": 347
+        },
+        {
+          "smiles": "CCCC",
+          "count": 42
+        },
+        {
+          "smiles": "cc([N+])cc(c)S",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}

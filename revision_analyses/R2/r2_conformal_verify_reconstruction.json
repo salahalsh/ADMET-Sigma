@@ -1,0 +1,140 @@
+{
+  "question": "does one threshold t = 1 - q_hat explain every stored set size?",
+  "all_tasks_consistent": true,
+  "n_tasks": 12,
+  "n_consistent": 12,
+  "per_task": [
+    {
+      "task": "NR-AR",
+      "n": 661,
+      "n_size0": 43,
+      "n_size1": 618,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.886621,
+      "t_upper_inclusive": 0.892192,
+      "consistent": true,
+      "implied_q_hat": 0.110593
+    },
+    {
+      "task": "NR-AR-LBD",
+      "n": 583,
+      "n_size0": 39,
+      "n_size1": 544,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.938859,
+      "t_upper_inclusive": 0.941413,
+      "consistent": true,
+      "implied_q_hat": 0.059864
+    },
+    {
+      "task": "NR-AhR",
+      "n": 581,
+      "n_size0": 0,
+      "n_size1": 539,
+      "n_size2": 42,
+      "t_lower_exclusive": 0.497667,
+      "t_upper_inclusive": 0.630781,
+      "consistent": true,
+      "implied_q_hat": 0.435776
+    },
+    {
+      "task": "NR-Aromatase",
+      "n": 478,
+      "n_size0": 11,
+      "n_size1": 467,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.661318,
+      "t_upper_inclusive": 0.688327,
+      "consistent": true,
+      "implied_q_hat": 0.325177
+    },
+    {
+      "task": "NR-ER",
+      "n": 517,
+      "n_size0": 0,
+      "n_size1": 442,
+      "n_size2": 75,
+      "t_lower_exclusive": 0.491872,
+      "t_upper_inclusive": 0.762675,
+      "consistent": true,
+      "implied_q_hat": 0.372726
+    },
+    {
+      "task": "NR-ER-LBD",
+      "n": 604,
+      "n_size0": 54,
+      "n_size1": 550,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.876844,
+      "t_upper_inclusive": 0.879086,
+      "consistent": true,
+      "implied_q_hat": 0.122035
+    },
+    {
+      "task": "NR-PPAR-gamma",
+      "n": 537,
+      "n_size0": 37,
+      "n_size1": 500,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.933092,
+      "t_upper_inclusive": 0.935934,
+      "consistent": true,
+      "implied_q_hat": 0.065487
+    },
+    {
+      "task": "SR-ARE",
+      "n": 457,
+      "n_size0": 0,
+      "n_size1": 330,
+      "n_size2": 127,
+      "t_lower_exclusive": 0.499071,
+      "t_upper_inclusive": 0.795386,
+      "consistent": true,
+      "implied_q_hat": 0.352772
+    },
+    {
+      "task": "SR-ATAD5",
+      "n": 625,
+      "n_size0": 36,
+      "n_size1": 589,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.893991,
+      "t_upper_inclusive": 0.906534,
+      "consistent": true,
+      "implied_q_hat": 0.099737
+    },
+    {
+      "task": "SR-HSE",
+      "n": 544,
+      "n_size0": 24,
+      "n_size1": 520,
+      "n_size2": 0,
+      "t_lower_exclusive": 0.762836,
+      "t_upper_inclusive": 0.773018,
+      "consistent": true,
+      "implied_q_hat": 0.232073
+    },
+    {
+      "task": "SR-MMP",
+      "n": 481,
+      "n_size0": 0,
+      "n_size1": 395,
+      "n_size2": 86,
+      "t_lower_exclusive": 0.49994,
+      "t_upper_inclusive": 0.744557,
+      "consistent": true,
+      "implied_q_hat": 0.377751
+    },
+    {
+      "task": "SR-p53",
+      "n": 581,
+      "n_size0": 0,
+      "n_size1": 577,
+      "n_size2": 4,
+      "t_lower_exclusive": 0.490513,
+      "t_upper_inclusive": 0.630331,
+      "consistent": true,
+      "implied_q_hat": 0.439578
+    }
+  ]
+}

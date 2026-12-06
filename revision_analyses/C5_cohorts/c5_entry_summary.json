@@ -1,0 +1,33 @@
+{
+  "BCS_94": {
+    "match": 72,
+    "MISMATCH": 22,
+    "smiles_invalid": 1
+  },
+  "CDS_130": {
+    "match": 82,
+    "MISMATCH": 48,
+    "smiles_invalid": 1
+  },
+  "COMPARATIVE_LIBRARY": {
+    "MISMATCH": 57,
+    "match": 51,
+    "smiles_invalid": 8
+  },
+  "PRI_38": {
+    "match": 29,
+    "MISMATCH": 9
+  },
+  "PRI_50_classes": {
+    "match": 37,
+    "smiles_invalid": 6,
+    "MISMATCH": 4,
+    "not_found_in_pubchem": 3
+  },
+  "_total": {
+    "match": 271,
+    "MISMATCH": 140,
+    "smiles_invalid": 16,
+    "not_found_in_pubchem": 3
+  }
+}

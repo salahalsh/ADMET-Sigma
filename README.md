@@ -1,138 +1,145 @@
-# ADMET-Σ: Supplementary Scripts and Data
+# ADMET-Σ: reproduction code and per-compound analysis outputs
 
-Reproducibility scripts for:
+Code and data that recompute every statistic, and redraw every figure, reported
+in:
 
-> **ADMET-Σ: A Multi-Engine ADMET Prediction Platform with Prediction Reliability Quantification, Clinical Developability Scoring, and Adverse Outcome Pathway Mapping**
+> **ADMET-Σ: a multi-engine ADMET prediction platform with prediction
+> reliability quantification, clinical developability scoring and adverse
+> outcome pathway annotation**
 >
 > Salah A. Alshehade
->
+> Department of Pharmacology, Faculty of Pharmacy, Universiti Sultan Zainal
+> Abidin, Besut Campus, 22200 Besut, Terengganu, Malaysia
+> ORCID [0000-0001-8732-1883](https://orcid.org/0000-0001-8732-1883)
 
-## Overview
+**Hosted application:** <https://insilicosigma.com/admet-sigma/>
+**Model checkpoints:** [10.5281/zenodo.18817766](https://doi.org/10.5281/zenodo.18817766)
 
-ADMET-Σ integrates three prediction tiers (RDKit rule-based, Deep-PK deep learning, and locally trained ML ensembles) with ten translational feature modules into a unified ADMET prediction platform that generates ~250 properties per compound.
+## What this repository is, and is not
 
-**Web application:** [https://insilicosigma.com/admet-sigma/](https://insilicosigma.com/admet-sigma/)
+ADMET-Σ is a hosted web application offered on a subscription basis. **The
+application itself is not open source.** The web layer, the prediction engines
+as deployed, and the curated knowledge bases (the AOP pathway set, the
+structural alert libraries, the drug-interaction tables) are not released.
 
-## Repository Structure
+What *is* released is the evidence layer: the per-compound outputs the engine
+produced for this paper, and the code that turns those outputs into every
+reported number and figure. A reader can therefore check the paper's analyses
+and statistics in full, without a subscription and without access to the hosted
+service.
+
+The honest consequence, stated here rather than left to be discovered: **the
+evaluations in the paper are reproducible from this repository; the deployed
+application is not independently auditable.** Reproducing a reported number
+means recomputing it from the committed engine outputs, not re-deriving those
+outputs from SMILES. The model layer is the exception, and is fully open: both
+ensembles can be retrained from public MoleculeNet data, and the deposited
+checkpoints re-scored, with the scripts in `retrain/`.
+
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) lists every script in the repository
+and states plainly whether a reader can run it.
+
+## Quick start
+
+```bash
+git clone https://github.com/salahalsh/ADMET-Sigma.git
+cd ADMET-Sigma
+pip install -r requirements.txt
+python check_reproducibility.py
+```
+
+That runs the 14 analyses a reader can run and prints `PASS` or `FAIL` for
+each; it takes about six minutes and needs no network access, no subscription
+and no model checkpoints. Add `--strict` to also require that every
+regenerated `.csv` and `.json` is byte-identical to the committed copy.
+
+The three analyses in `revision_analyses/R2/` are the fastest way to see the
+mechanism at work. For example:
+
+```bash
+cd revision_analyses/R2
+python r2_conformal_coverage.py
+```
+
+reports the empirical coverage of the conformal prediction sets on held-out
+Tox21 data, marginally and per class. It is worth running: the marginal
+coverage meets the nominal 0.90 level, and the class-conditional coverage is
+0.966 on inactives against 0.276 on actives. That asymmetry is reported in the
+paper, and this script is how it was found.
+
+## Layout
 
 ```
 ADMET-Sigma/
-├── 01_train_models.py              # Script S1: Train RF+GB ensembles on TOX21/ClinTox
-├── 02_validate_pri_cds.py          # Script S2: Validate PRI and CDS metrics
-├── 03_case_studies.py              # Script S3: Run case studies (38 reference drugs)
-├── 05_production_validation.py     # Script S5: Production pipeline validation
-├── trained_models/
-│   ├── tox21/
-│   │   ├── checkpoints/            # Trained ensemble model (joblib)
-│   │   ├── metadata.json           # Training metadata and metrics
-│   │   └── curves.json             # ROC curve data
-│   └── clintox/
-│       ├── checkpoints/            # Trained ensemble model (joblib)
-│       ├── metadata.json           # Training metadata and metrics
-│       └── curves.json             # ROC curve data
-├── validation_results/
-│   ├── pri_calibration_results.csv # PRI validation on 38 reference drugs
-│   ├── cds_validation_results.csv  # CDS approved vs withdrawn comparison
-│   └── cds_validation_summary.json # Statistical summary
-├── production_results/
-│   ├── validation_production.csv   # Production pipeline validation data
-│   ├── production_summary.json     # Summary statistics
-│   ├── case_study_production.json  # Case study production outputs
-│   └── case_study_raw.json         # Raw pipeline outputs
-├── case_study_results/
-│   ├── case_study_profiles.json    # Complete ADMET profiles
-│   ├── case_study_summary.csv      # Summary table
-│   └── case_study_report.txt       # Human-readable report
-├── figures/                        # Generated manuscript figures (PDF + PNG)
-├── LICENSE                         # CC BY-NC 4.0
-└── README.md
+├── check_reproducibility.py      Runs every analysis a reader can run
+├── REPRODUCIBILITY.md            Per-script manifest: runnable, or record only
+├── DATA_SOURCES.md               Provenance and licence of each committed dataset
+├── requirements.txt              Pinned to the versions that produced the results
+├── CITATION.cff
+│
+├── revision_analyses/            The analyses behind the revised paper
+│   ├── C0_environment/           Exact interpreter, versions, platform commit
+│   ├── C1_cds_clinical/          Clinical developability score
+│   ├── C2_pri_rank/              Prediction reliability index, held-out Tox21
+│   ├── C3_bcs/                   Biopharmaceutics classification
+│   ├── C4_consensus/             Inter-engine consensus
+│   ├── C5_cohorts/               Cohort composition and structure verification
+│   └── R2/                       Conformal coverage, BCS permutation test,
+│                                 ECFP bit interpretation
+│
+├── retrain/                      Model training and checkpoint verification
+├── figures/                      The figures as published, and make_fig1.py
+│
+├── 01_train_models.py            First-submission scripts, kept as the record
+├── 02_validate_pri_cds.py          of that round; superseded by retrain/ and
+├── 03_case_studies.py              revision_analyses/
+├── 05_production_validation.py
+│
+├── trained_models/               Training metadata and ROC curves
+├── validation_results/           PRI and CDS validation outputs
+├── production_results/           Production pipeline outputs
+└── case_study_results/           Full ADMET profiles for the reference drugs
 ```
 
-## Scripts
+Model checkpoints (~725 MB of `.joblib` files and the fingerprint matrix) are
+too large for Git and live in the Zenodo deposit. Unpack it into
+`retrain/staging/`, or point `ADMETS_STAGING` at it, and
+`retrain/verify_retrain.py` will reload every checkpoint, re-score the held-out
+scaffold split, and require the recomputed AUCs to match the stored metadata
+exactly.
 
-### Script S1: Model Training (`01_train_models.py`)
+## Model performance
 
-Trains per-task Random Forest (500 estimators) and Gradient Boosting (200 estimators) ensemble classifiers on MoleculeNet TOX21 (12 tasks, 7,831 compounds) and ClinTox (2 tasks, 1,491 compounds) using scaffold-based splitting and ECFP4 2048-bit fingerprints.
+Both ensembles were retrained for the revision with a fixed seed, so the
+deposited checkpoints and the reported performance come from a single run.
 
-```bash
-python 01_train_models.py --output_dir ./trained_models
-```
+| Dataset | Tasks | Architecture | Split | Features |
+|---|---|---|---|---|
+| Tox21 | 12 | RF(500) + GB(200) | Bemis-Murcko scaffold | ECFP4, radius 2, 2048 bits |
+| ClinTox | 2 | RF(500) + GB(200) | Bemis-Murcko scaffold | ECFP4, radius 2, 2048 bits |
 
-### Script S2: PRI and CDS Validation (`02_validate_pri_cds.py`)
+Per-task AUC-ROC, the decision thresholds and the held-out ROC curves are in
+`trained_models/*/metadata.json` and `curves.json`, and are reproducible from
+the deposited checkpoints. Mean AUC-ROC is reported in the paper rather than
+here, so that one number has one source.
 
-Validates the Prediction Reliability Index (PRI) and Clinical Developability Score (CDS) using a panel of 38 well-characterized drugs (25 FDA-approved, 13 withdrawn).
+## Environment
 
-```bash
-python 02_validate_pri_cds.py --models_dir ./trained_models --output_dir ./validation_results
-```
+Every analysis was run on Python 3.13.14 with the versions pinned in
+`requirements.txt`. `revision_analyses/C0_environment/ENVIRONMENT.md` records
+the platform commit, the engine tier used, and the platform fixes that landed
+before the revision together with their effect on the reported numbers.
 
-### Script S3: Case Studies (`03_case_studies.py`)
+Only `retrain/retrain_models.py` and `retrain/verify_retrain.py` need DeepChem,
+which they use to download MoleculeNet and regenerate the scaffold split.
+Nothing else in the repository requires it.
 
-Runs comprehensive ADMET-Σ profiling on reference compounds including aspirin, simvastatin, and troglitazone. Generates all case study data reported in the manuscript.
+## Licence
 
-```bash
-python 03_case_studies.py --models_dir ./trained_models --output_dir ./case_study_results
-```
+Code and the analysis outputs that are this work's own: **CC BY-NC 4.0** (see
+[`LICENSE`](LICENSE)). Non-commercial use with attribution; commercial use
+requires prior permission from the author.
 
-### Script S4: Production Validation (`05_production_validation.py`)
-
-Validates the production ADMET-Σ pipeline by running all 38 reference drugs through the live system and comparing outputs against expected values.
-
-```bash
-python 05_production_validation.py --output_dir ./production_results
-```
-
-## Requirements
-
-```
-python >= 3.10
-numpy >= 1.24
-scikit-learn >= 1.2
-rdkit >= 2023.03
-deepchem >= 2.5.0
-matplotlib >= 3.7
-pandas >= 2.0
-scipy >= 1.10
-joblib >= 1.2
-```
-
-Install all dependencies:
-
-```bash
-pip install numpy scikit-learn rdkit deepchem matplotlib pandas scipy joblib
-```
-
-## Trained Models
-
-> **Note:** Model checkpoint files (`.joblib`) are not included in this repository due to size constraints (~600 MB). To generate them, run `python 01_train_models.py`. Training metadata and ROC curve data are included.
-
-Pre-trained model performance on `trained_models/`:
-
-| Dataset | Tasks | Architecture | Split | Mean AUC-ROC |
-|---------|-------|-------------|-------|-------------|
-| TOX21 | 12 | RF(500) + GB(200) | Scaffold | 0.710 |
-| ClinTox | 2 | RF(500) + GB(200) | Scaffold | 0.777 |
-
-Models use ECFP4 Morgan fingerprints (radius=2, 2048 bits) as input features.
-
-## Reproducing Manuscript Results
-
-To reproduce all results from the manuscript, run the scripts in order:
-
-```bash
-# 1. Train models (or use provided pre-trained models)
-python 01_train_models.py --output_dir ./trained_models
-
-# 2. Validate PRI and CDS
-python 02_validate_pri_cds.py --models_dir ./trained_models --output_dir ./validation_results
-
-# 3. Run case studies
-python 03_case_studies.py --models_dir ./trained_models --output_dir ./case_study_results
-
-# 4. Validate production pipeline (requires running ADMET-Σ web application)
-python 05_production_validation.py --output_dir ./production_results
-```
-
-## License
-
-This project is licensed under the [CC BY-NC 4.0 License](LICENSE) - non-commercial use with attribution required.
+Committed data derived from third-party resources carry their own terms, which
+are set out per file in [`DATA_SOURCES.md`](DATA_SOURCES.md). In particular,
+the ChEMBL-derived columns of the cohort tables are CC BY-SA 3.0.

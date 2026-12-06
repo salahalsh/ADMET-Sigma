@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    "FDA_APPROVED",
+    "CT_TOX"
+  ],
+  "n_train": 1184,
+  "n_valid": 148,
+  "n_test": 148,
+  "metadata_sizes": {
+    "training_size": 1184,
+    "validation_size": 148,
+    "test_size": 148
+  },
+  "n_shipped_training_smiles": 1165,
+  "regen_not_in_shipped": 0,
+  "shipped_not_in_regen": 0,
+  "test_in_shipped_train": 0
+}

@@ -1,0 +1,11 @@
+D:\myTools\Tool - InsilicoX Project\insilicox_web_app\insilicox\settings.py:58: UserWarning: DJANGO_SECRET_KEY not set! Using locally persisted dev key at D:\myTools\Tool - InsilicoX Project\insilicox_web_app\.django_secret_key. Set DJANGO_SECRET_KEY for production.
+  warnings.warn(
+2026-11-02 14:07:09,363 INFO DescriptorTypeRegistry initialized with 10 descriptor types
+2026-11-02 14:07:09,363 INFO Available: 10 descriptors
+2026-11-02 14:07:12,296 INFO push: disabled in this process (NOTIFY_PUSH_ENABLED / INSILICOX_FCM_ENABLED is off)
+D:\myTools\Tool - InsilicoX Project\insilicox_env\Lib\site-packages\django\db\backends\utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+2026-11-02 14:07:12,402 INFO REINVENT4 app initialized
+2026-11-02 14:07:12,676 INFO Found R at: C:\Program Files\R\R-4.6.0\bin\Rscript.exe
+2026-11-02 14:07:17,213 INFO n=95 acc=0.558 kappa=0.408 per_class={'I': np.float64(0.62), 'II': np.float64(0.62), 'III': np.float64(0.6), 'IV': np.float64(0.36)}
+2026-11-02 14:07:17,213 INFO sol-axis=0.695 perm-axis=0.779 indep n=72 acc=0.5

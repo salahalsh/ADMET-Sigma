@@ -1,0 +1,48 @@
+{
+  "cohort_sizes": {
+    "CDS_130/approved": 91,
+    "CDS_130/withdrawn": 40,
+    "PRI_38/approved": 25,
+    "PRI_38/withdrawn": 13,
+    "PRI_50_classes/CLASS_A_ESTABLISHED": 15,
+    "PRI_50_classes/CLASS_B_NATURAL": 10,
+    "PRI_50_classes/CLASS_C_PROTAC_MACRO": 10,
+    "PRI_50_classes/CLASS_D_FRAGMENTS": 15,
+    "BCS_94/reference": 95,
+    "COMPARATIVE_LIBRARY/reference": 116
+  },
+  "unique_compounds": 260,
+  "structure_check_by_cohort": {
+    "CDS_130": {
+      "match": 82,
+      "MISMATCH": 48,
+      "smiles_invalid": 1
+    },
+    "PRI_38": {
+      "match": 30,
+      "MISMATCH": 8
+    },
+    "PRI_50_classes": {
+      "match": 37,
+      "MISMATCH": 4,
+      "not_found_in_pubchem": 3,
+      "smiles_invalid": 6
+    },
+    "BCS_94": {
+      "match": 72,
+      "MISMATCH": 22,
+      "smiles_invalid": 1
+    },
+    "COMPARATIVE_LIBRARY": {
+      "match": 69,
+      "MISMATCH": 41,
+      "smiles_invalid": 6
+    }
+  },
+  "cds130_withdrawn_vs_chembl_withdrawn_record": {
+    "chembl_withdrawn=None": 18,
+    "chembl_withdrawn=False": 10,
+    "chembl_withdrawn=True": 12
+  },
+  "n_mismatch_or_missing": 108
+}

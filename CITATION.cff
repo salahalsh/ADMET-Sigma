@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or the analyses in it, please cite the paper below."
+title: "ADMET-Sigma: reproduction code and per-compound analysis outputs"
+abstract: >-
+  Analysis code and per-compound engine outputs that recompute every statistic
+  and redraw every figure reported in the ADMET-Sigma paper. The hosted
+  ADMET-Sigma application, its prediction engines as deployed and its curated
+  knowledge bases are not included; see REPRODUCIBILITY.md for what can and
+  cannot be run from this repository.
+type: software
+version: 2.0.0
+date-released: "2026-12-07"
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/salahalsh/ADMET-Sigma"
+url: "https://insilicosigma.com/admet-sigma/"
+keywords:
+  - ADMET
+  - cheminformatics
+  - conformal prediction
+  - applicability domain
+  - adverse outcome pathway
+  - drug developability
+  - reproducibility
+authors:
+  - family-names: Alshehade
+    given-names: Salah A.
+    orcid: "https://orcid.org/0000-0001-8732-1883"
+    affiliation: >-
+      Department of Pharmacology, Faculty of Pharmacy, Universiti Sultan Zainal
+      Abidin, Besut Campus, 22200 Besut, Terengganu, Malaysia
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18817766
+    description: Trained model checkpoints and training artefacts (concept DOI)
+preferred-citation:
+  type: article
+  title: >-
+    ADMET-Sigma: a multi-engine ADMET prediction platform with prediction
+    reliability quantification, clinical developability scoring and adverse
+    outcome pathway annotation
+  authors:
+    - family-names: Alshehade
+      given-names: Salah A.
+      orcid: "https://orcid.org/0000-0001-8732-1883"
+  year: 2026
+  status: submitted

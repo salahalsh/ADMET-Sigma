@@ -1,0 +1,9 @@
+# Normalise line endings so the repository is identical on every platform.
+* text=auto eol=lf
+
+# Binary: never touch these.
+*.pdf   binary
+*.npz   binary
+*.npy   binary
+*.joblib binary
+*.png   binary

@@ -1,0 +1,262 @@
+2026-11-02 13:46:11,117 INFO cohort sizes: {('CDS_130', 'approved'): 91, ('CDS_130', 'withdrawn'): 40, ('PRI_38', 'approved'): 25, ('PRI_38', 'withdrawn'): 13, ('PRI_50_classes', 'CLASS_A_ESTABLISHED'): 15, ('PRI_50_classes', 'CLASS_B_NATURAL'): 10, ('PRI_50_classes', 'CLASS_C_PROTAC_MACRO'): 10, ('PRI_50_classes', 'CLASS_D_FRAGMENTS'): 15, ('BCS_94', 'reference'): 95, ('COMPARATIVE_LIBRARY', 'reference'): 116}
+2026-11-02 13:46:11,304 INFO Aspirin                      match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,242 INFO Amlodipine                   match                  phase=None withdrawn=None 
+2026-11-02 13:47:01,243 INFO Metoprolol                   match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,243 INFO Losartan                     match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,243 INFO Warfarin                     match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,243 INFO Atorvastatin                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,243 INFO Lisinopril                   match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,823 INFO Hydrochlorothiazide          match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:01,824 INFO Furosemide                   match                  phase=None withdrawn=None 
+2026-11-02 13:47:01,824 INFO Clopidogrel                  match                  phase=None withdrawn=None 
+2026-11-02 13:47:01,824 INFO Digoxin                      MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:47:26,215 INFO Verapamil                    match                  phase=None withdrawn=None 
+2026-11-02 13:47:26,216 INFO Propranolol                  match                  phase=None withdrawn=None 
+2026-11-02 13:47:26,216 INFO Captopril                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:26,216 INFO Spironolactone               match                  phase=4.0 withdrawn=False 
+2026-11-02 13:47:26,216 INFO Fluoxetine                   match                  phase=None withdrawn=None 
+2026-11-02 13:47:52,215 INFO Diazepam                     match                  phase=None withdrawn=None 
+2026-11-02 13:47:52,256 INFO Gabapentin                   match                  phase=None withdrawn=None 
+2026-11-02 13:47:53,238 INFO Carbamazepine                match                  phase=None withdrawn=None 
+2026-11-02 13:47:53,239 INFO Sertraline                   match                  phase=None withdrawn=None 
+2026-11-02 13:48:02,713 INFO Lamotrigine                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:08,455 INFO Levetiracetam                match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:08,455 INFO Zolpidem                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:48:08,455 INFO Aripiprazole                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:48:38,951 INFO Quetiapine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:38,952 INFO Topiramate                   match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:38,952 INFO Phenytoin                    match                  phase=None withdrawn=None 
+2026-11-02 13:48:43,205 INFO Amoxicillin                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:43,205 INFO Ciprofloxacin                match                  phase=4.0 withdrawn=False 
+2026-11-02 13:48:43,205 INFO Azithromycin                 smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 13:49:43,231 INFO Metronidazole                match                  phase=None withdrawn=None 
+2026-11-02 13:49:43,231 INFO Doxycycline                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:49:43,232 INFO Acyclovir                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:49:43,232 INFO Fluconazole                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:49:43,232 INFO Trimethoprim                 match                  phase=4.0 withdrawn=False 
+2026-11-02 13:49:43,232 INFO Nitrofurantoin               match                  phase=4.0 withdrawn=False 
+2026-11-02 13:49:44,230 INFO Levofloxacin                 match                  phase=None withdrawn=None 
+2026-11-02 13:49:44,231 INFO Clindamycin                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:49:48,204 INFO Oseltamivir                  match                  phase=None withdrawn=None 
+2026-11-02 13:49:49,232 INFO Metformin                    match                  phase=None withdrawn=None 
+2026-11-02 13:50:34,303 INFO Pioglitazone                 match                  phase=None withdrawn=None 
+2026-11-02 13:50:34,304 INFO Sitagliptin                  match                  phase=None withdrawn=None 
+2026-11-02 13:50:39,827 INFO Allopurinol                  match                  phase=None withdrawn=None 
+2026-11-02 13:50:39,827 INFO Levothyroxine                match                  phase=None withdrawn=None 
+2026-11-02 13:50:39,828 INFO Glipizide                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:51:06,980 INFO Empagliflozin                match                  phase=None withdrawn=None 
+2026-11-02 13:51:25,798 INFO Colchicine                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:51:27,235 INFO Rosuvastatin                 match                  phase=None withdrawn=None 
+2026-11-02 13:51:27,236 INFO Simvastatin                  MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:51:33,302 INFO Omeprazole                   match                  phase=None withdrawn=None 
+2026-11-02 13:51:34,228 INFO Pantoprazole                 match                  phase=None withdrawn=None 
+2026-11-02 13:52:00,232 INFO Famotidine                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:52:00,233 INFO Ondansetron                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:52:00,233 INFO Loperamide                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:52:00,233 INFO Metoclopramide               match                  phase=4.0 withdrawn=False 
+2026-11-02 13:52:13,237 INFO Misoprostol                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:53:10,289 INFO Sulfasalazine                match                  phase=4.0 withdrawn=False 
+2026-11-02 13:53:16,327 INFO Montelukast                  match                  phase=None withdrawn=None 
+2026-11-02 13:53:16,328 INFO Cetirizine                   match                  phase=None withdrawn=None 
+2026-11-02 13:53:16,328 INFO Loratadine                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:53:18,206 INFO Prednisone                   match                  phase=None withdrawn=None 
+2026-11-02 13:53:57,154 INFO Theophylline                 match                  phase=None withdrawn=None 
+2026-11-02 13:53:57,154 INFO Fexofenadine                 match                  phase=None withdrawn=None 
+2026-11-02 13:53:57,155 INFO Ibuprofen                    match                  phase=None withdrawn=None 
+2026-11-02 13:53:57,155 INFO Naproxen                     match                  phase=None withdrawn=None 
+2026-11-02 13:54:02,203 INFO Celecoxib                    match                  phase=None withdrawn=None 
+2026-11-02 13:54:09,200 INFO Meloxicam                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:54:35,282 INFO Indomethacin                 match                  phase=None withdrawn=None 
+2026-11-02 13:54:35,282 INFO Methotrexate                 match                  phase=None withdrawn=None 
+2026-11-02 13:54:35,283 INFO Capecitabine                 MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:54:35,283 INFO Letrozole                    match                  phase=None withdrawn=None 
+2026-11-02 13:55:14,025 INFO Erlotinib                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:14,026 INFO Sorafenib                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:25,250 INFO Anastrozole                  MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:55:25,251 INFO Hydroxyurea                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:25,251 INFO Sildenafil                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:55:25,251 INFO Finasteride                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:55:25,251 INFO Sumatriptan                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:40,094 INFO Hydroxychloroquine           match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:40,095 INFO Tamoxifen                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:40,095 INFO Imatinib                     match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:40,228 INFO Doxorubicin                  match                  phase=None withdrawn=None 
+2026-11-02 13:55:40,228 INFO Acetaminophen                match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:40,228 INFO Caffeine                     match                  phase=4.0 withdrawn=False 
+2026-11-02 13:55:42,362 INFO Atenolol                     match                  phase=4.0 withdrawn=False 
+2026-11-02 13:56:02,266 INFO Duloxetine                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:56:02,267 INFO Venlafaxine                  match                  phase=4.0 withdrawn=False 
+2026-11-02 13:56:56,929 INFO Escitalopram                 MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:56:56,929 INFO Bupropion                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:56:56,929 INFO Tadalafil                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:56:56,929 INFO Ezetimibe                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:56:56,929 INFO Troglitazone                 match                  phase=None withdrawn=None 
+2026-11-02 13:56:56,929 INFO Bromfenac                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:57:00,203 INFO Pemoline                     MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:57:03,228 INFO Nefazodone                   match                  phase=None withdrawn=None 
+2026-11-02 13:57:36,979 INFO Trovafloxacin                MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:57:36,979 INFO Lumiracoxib                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:57:36,979 INFO Benoxaprofen                 match                  phase=None withdrawn=None 
+2026-11-02 13:57:36,980 INFO Tolcapone                    match                  phase=4.0 withdrawn=False 
+2026-11-02 13:57:36,980 INFO Ximelagatran                 MISMATCH               phase=4.0 withdrawn=True 2006
+2026-11-02 13:57:36,980 INFO Ebrotidine                   MISMATCH               phase=4.0 withdrawn=True 1998
+2026-11-02 13:58:54,892 INFO Amineptine                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 13:58:54,893 INFO Nimesulide                   match                  phase=4.0 withdrawn=True 2005
+2026-11-02 13:58:54,893 INFO Rofecoxib                    match                  phase=None withdrawn=None 
+2026-11-02 13:58:54,893 INFO Valdecoxib                   MISMATCH               phase=4.0 withdrawn=True 2005
+2026-11-02 13:58:54,893 INFO Tegaserod                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:58:54,893 INFO Sibutramine                  MISMATCH               phase=4.0 withdrawn=True 2010
+2026-11-02 13:58:54,893 INFO Rosiglitazone                match                  phase=4.0 withdrawn=True 2010
+2026-11-02 13:58:54,894 INFO Cerivastatin                 MISMATCH               phase=4.0 withdrawn=True 2001
+2026-11-02 13:58:54,894 INFO Mibefradil                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:58:54,894 INFO Encainide                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 13:58:54,894 INFO Propoxyphene                 match                  phase=None withdrawn=None 
+2026-11-02 13:58:57,229 INFO Phenylpropanolamine          match                  phase=None withdrawn=None 
+2026-11-02 14:00:26,204 INFO Cisapride                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,204 INFO Terfenadine                  match                  phase=4.0 withdrawn=True 1997
+2026-11-02 14:00:26,205 INFO Grepafloxacin                MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,205 INFO Astemizole                   match                  phase=4.0 withdrawn=True 1998
+2026-11-02 14:00:26,205 INFO Thioridazine                 MISMATCH               phase=4.0 withdrawn=True 2005
+2026-11-02 14:00:26,205 INFO Dexfenfluramine              MISMATCH               phase=4.0 withdrawn=True 1997
+2026-11-02 14:00:26,205 INFO Fenfluramine                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,205 INFO Rimonabant                   MISMATCH               phase=4.0 withdrawn=True 2008
+2026-11-02 14:00:26,205 INFO Rapacuronium                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,205 INFO Temafloxacin                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,206 INFO Nomifensine                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:00:26,206 INFO Zimelidine                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:00:53,776 INFO Alosetron                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:00:57,198 INFO Phenacetin                   match                  phase=None withdrawn=None 
+2026-11-02 14:01:11,291 INFO Aminopyrine                  match                  phase=None withdrawn=None 
+2026-11-02 14:01:11,291 INFO Ibufenac                     match                  phase=None withdrawn=None 
+2026-11-02 14:01:18,332 INFO Methysergide                 MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:01:19,267 INFO Pergolide                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:01:23,294 INFO Curcumin                     match                  phase=None withdrawn=None 
+2026-11-02 14:01:37,324 INFO Berberine                    match                  phase=None withdrawn=None 
+2026-11-02 14:01:44,272 INFO Artemisinin                  match                  phase=None withdrawn=None 
+2026-11-02 14:02:10,272 INFO Quercetin                    MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:02:10,273 INFO Resveratrol                  match                  phase=None withdrawn=None 
+2026-11-02 14:02:10,273 INFO Camptothecin                 match                  phase=None withdrawn=None 
+2026-11-02 14:02:10,273 INFO Baccatin_core                not_found_in_pubchem   phase=None withdrawn=None 
+2026-11-02 14:02:15,278 INFO EGCG                         match                  phase=None withdrawn=None 
+2026-11-02 14:02:28,388 INFO Capsaicin                    match                  phase=None withdrawn=None 
+2026-11-02 14:02:37,266 INFO ARV-110                      smiles_invalid         phase=None withdrawn=None 
+2026-11-02 14:02:37,267 INFO Cyclosporine_A               not_found_in_pubchem   phase=None withdrawn=None 
+2026-11-02 14:03:05,923 INFO Rapamycin                    smiles_invalid         phase=None withdrawn=None 
+2026-11-02 14:03:14,654 INFO Venetoclax                   smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:03:14,655 INFO Lenalidomide                 MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:03:14,655 INFO Thalidomide                  match                  phase=None withdrawn=None 
+2026-11-02 14:03:14,655 INFO Everolimus                   smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:03:14,655 INFO Tacrolimus                   smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:03:14,655 INFO Erythromycin                 match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:14,656 INFO Vancomycin_simplified        smiles_invalid         phase=None withdrawn=None 
+2026-11-02 14:03:14,656 INFO Pyrazine                     match                  phase=3.0 withdrawn=False 
+2026-11-02 14:03:14,656 INFO Thiophene-2-carboxaldehyde   match                  phase=None withdrawn=None 
+2026-11-02 14:03:14,920 INFO Benzimidazole                match                  phase=-1.0 withdrawn=False 
+2026-11-02 14:03:14,920 INFO 2-Aminopyrimidine            match                  phase=None withdrawn=None 
+2026-11-02 14:03:16,180 INFO Cyclopentanone               match                  phase=None withdrawn=False 
+2026-11-02 14:03:17,020 INFO 4-Nitropyridine_N-oxide      not_found_in_pubchem   phase=None withdrawn=None 
+2026-11-02 14:03:18,365 INFO Indole                       match                  phase=None withdrawn=False 
+2026-11-02 14:03:18,366 INFO 2-Furaldehyde                match                  phase=None withdrawn=None 
+2026-11-02 14:03:19,434 INFO Imidazole                    match                  phase=None withdrawn=False 
+2026-11-02 14:03:20,296 INFO Pyrrole                      match                  phase=3.0 withdrawn=False 
+2026-11-02 14:03:20,297 INFO Thiazole                     match                  phase=None withdrawn=None 
+2026-11-02 14:03:20,887 INFO 1,3-Dioxolane                match                  phase=None withdrawn=None 
+2026-11-02 14:03:23,562 INFO Furan                        match                  phase=None withdrawn=False 
+2026-11-02 14:03:23,563 INFO 3-Methylindole               match                  phase=None withdrawn=None 
+2026-11-02 14:03:23,563 INFO Nicotinamide                 match                  phase=None withdrawn=None 
+2026-11-02 14:03:25,353 INFO Antipyrine                   match                  phase=3.0 withdrawn=False 
+2026-11-02 14:03:28,324 INFO Ketoprofen                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:28,324 INFO Prednisolone                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:28,325 INFO Valproic acid                match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:29,243 INFO Diltiazem                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:30,341 INFO Midazolam                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:31,119 INFO Desipramine                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:31,746 INFO Imipramine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:33,708 INFO Chloroquine                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:34,470 INFO Piroxicam                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:34,471 INFO Glibenclamide                MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:03:35,346 INFO Nifedipine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:38,368 INFO Danazol                      MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:38,905 INFO Ketoconazole                 MISMATCH               phase=4.0 withdrawn=True 2011
+2026-11-02 14:03:39,668 INFO Nalidixic acid               match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:40,043 INFO Griseofulvin                 match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:41,820 INFO Carvedilol                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:42,608 INFO Lovastatin                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:42,976 INFO Diclofenac                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:44,586 INFO Mefenamic acid               match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:45,517 INFO Phenazopyridine              match                  phase=4.0 withdrawn=True 1984
+2026-11-02 14:03:46,098 INFO Lansoprazole                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:46,616 INFO Fenofibrate                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:48,398 INFO Ritonavir                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:50,048 INFO Atovaquone                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:50,756 INFO Efavirenz                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:50,756 INFO Ranitidine                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:52,350 INFO Cimetidine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:53,237 INFO Enalapril                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:53,962 INFO Chloramphenicol              match                  phase=4.0 withdrawn=True 2012
+2026-11-02 14:03:54,765 INFO Pravastatin                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:56,458 INFO Nadolol                      MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:03:56,458 INFO Zidovudine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:03:57,348 INFO Taxol                        match                  phase=None withdrawn=None 
+2026-11-02 14:03:59,383 INFO Cyclosporine                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:00,641 INFO Amphotericin B               MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:00,641 INFO Chlorthalidone               match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:01,436 INFO Nevirapine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:04,840 INFO Saquinavir                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:05,564 INFO Indinavir                    match                  phase=3.0 withdrawn=False 
+2026-11-02 14:04:05,564 INFO Tobramycin                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:05,564 INFO Vancomycin                   smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:04:08,909 INFO Colistin                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:09,551 INFO Mebendazole                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:09,990 INFO Ganciclovir                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:09,991 INFO Nabumetone                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:12,623 INFO Albendazole                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:12,624 INFO Dapsone                      match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:12,832 INFO Chlorzoxazone                match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:13,239 INFO Acetazolamide                match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:15,735 INFO Nelfinavir                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:16,458 INFO Talinolol                    MISMATCH               phase=2.0 withdrawn=False 
+2026-11-02 14:04:16,608 INFO Mycophenolate mofetil        match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:16,872 INFO Paroxetine                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:19,297 INFO Haloperidol                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:21,864 INFO Risperidone                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:21,877 INFO Olanzapine                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:23,629 INFO Lithium carbonate            MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:23,811 INFO Gefitinib                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:26,049 INFO Sunitinib                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:26,317 INFO Exemestane                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:29,167 INFO Bortezomib                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:29,167 INFO Ramipril                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:31,317 INFO Valsartan                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:31,576 INFO Amiodarone                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:35,142 INFO Clarithromycin               MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:35,304 INFO Ampicillin                   match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:36,509 INFO Ceftriaxone                  match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:36,551 INFO Tenofovir disoproxil         MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:38,644 INFO Liraglutide                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:39,623 INFO Acarbose                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:41,496 INFO Canagliflozin                MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:41,496 INFO Salbutamol                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:04:42,043 INFO Fluticasone propionate       smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:04:43,381 INFO Ipratropium bromide          MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:43,978 INFO Mesalazine                   MISMATCH               phase=None withdrawn=None 
+2026-11-02 14:04:45,692 INFO Alendronate                  match                  phase=None withdrawn=None 
+2026-11-02 14:04:46,285 INFO Methotrexate sodium          MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:46,556 INFO Testosterone                 MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:50,175 INFO Estradiol                    match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:50,175 INFO Rivaroxaban                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:52,317 INFO Apixaban                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:52,318 INFO Heparin sodium               MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:52,948 INFO Tolvaptan                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:53,786 INFO Timolol                      match                  phase=4.0 withdrawn=False 
+2026-11-02 14:04:53,786 INFO Latanoprost                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:55,348 INFO Tretinoin                    smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:04:56,446 INFO Isotretinoin                 smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:04:57,082 INFO Dexamethasone                MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:57,269 INFO Lidocaine                    MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:58,767 INFO Morphine                     MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:04:59,601 INFO Tramadol                     smiles_invalid         phase=4.0 withdrawn=False 
+2026-11-02 14:05:00,151 INFO Pregabalin                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:05:00,203 INFO Mirtazapine                  MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:05:03,318 INFO Clonazepam                   MISMATCH               phase=4.0 withdrawn=False 
+2026-11-02 14:05:03,333 INFO summary {"cohort_sizes": {"CDS_130/approved": 91, "CDS_130/withdrawn": 40, "PRI_38/approved": 25, "PRI_38/withdrawn": 13, "PRI_50_classes/CLASS_A_ESTABLISHED": 15, "PRI_50_classes/CLASS_B_NATURAL": 10, "PRI_50_classes/CLASS_C_PROTAC_MACRO": 10, "PRI_50_classes/CLASS_D_FRAGMENTS": 15, "BCS_94/reference": 95, "COMPARATIVE_LIBRARY/reference": 116}, "unique_compounds": 260, "structure_check_by_cohort": {"CDS_130": {"match": 82, "MISMATCH": 48, "smiles_invalid": 1}, "PRI_38": {"match": 30, "MISMATCH": 8}, "PRI_50_classes": {"match": 37, "MISMATCH": 4, "not_found_in_pubchem": 3, "smiles_invalid": 6}, "BCS_94": {"match": 72, "MISMATCH": 22, "smiles_invalid": 1}, "COMPARATIVE_LIBRARY": {"match": 69, "MISMATCH": 41, "smiles_invalid": 6}}, "cds130_withdrawn_vs_chembl_withdrawn_record": {"chembl_withdrawn=None": 18, "chembl_withdrawn=False": 10, "chembl_withdrawn=True": 12}, "n_mismatch_or_missing": 108}

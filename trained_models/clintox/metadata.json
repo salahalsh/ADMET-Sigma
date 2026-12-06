@@ -1,101 +1,75 @@
 {
-  "model_type": "sklearn_ensemble",
-  "version": "1.0.0",
-  "training_date": "2026-02-20T15:18:48.448569",
-  "dataset": "clintox",
+  "name": "clintox",
+  "version": "2.0.0",
+  "dataset": "CLINTOX",
   "tasks": [
     "FDA_APPROVED",
     "CT_TOX"
   ],
   "n_tasks": 2,
-  "fingerprint": {
-    "type": "ECFP4 (Morgan)",
-    "radius": 2,
-    "n_bits": 2048
-  },
-  "split_method": "scaffold (Bemis-Murcko)",
-  "split_ratios": "80/10/10",
-  "rf_params": {
-    "n_estimators": 500,
-    "max_depth": null,
-    "min_samples_split": 2,
-    "min_samples_leaf": 1,
-    "class_weight": "balanced",
-    "n_jobs": -1,
+  "model_type": "sklearn_ensemble",
+  "featurizer": "ECFP4",
+  "n_features": 2048,
+  "training_date": "2026-11-03T08:16:52",
+  "training_size": 1184,
+  "validation_size": 148,
+  "test_size": 148,
+  "auc_roc": 0.7512372710527231,
+  "auc_pr": 0.6122175306639744,
+  "accuracy": 0.652027027027027,
+  "f1_score": 0.48699095022624433,
+  "mcc": 0.19811572388901447,
+  "balanced_accuracy": 0.6926771626177318,
+  "balanced_accuracy_at_0.5": 0.5,
+  "training_time_seconds": 76.2,
+  "hyperparameters": {
+    "model_type": "sklearn_ensemble",
+    "featurizer": "ECFP4",
+    "fp_bits": 2048,
+    "fp_radius": 2,
+    "splitter": "scaffold",
+    "rf_trees": 500,
+    "rf_max_depth": null,
+    "gb_trees": 200,
+    "gb_max_depth": 5,
+    "gb_lr": 0.1,
+    "gb_subsample": 0.8,
+    "versions": {
+      "scikit_learn": "1.7.2",
+      "numpy": "2.1.3",
+      "joblib": "1.5.2",
+      "python": "3.13.14"
+    },
     "random_state": 42
   },
-  "gb_params": {
-    "n_estimators": 200,
-    "max_depth": 5,
-    "learning_rate": 0.1,
-    "subsample": 0.8,
-    "min_samples_split": 5,
-    "random_state": 42
+  "optimal_thresholds": {
+    "FDA_APPROVED": 0.9530784531421508,
+    "CT_TOX": 0.07204995425980047
   },
-  "validation_metrics": {
-    "FDA_APPROVED": {
-      "auc_roc": 0.8227699530516431,
-      "auc_pr": 0.9916183391046789,
-      "accuracy": 0.9594594594594594,
-      "balanced_accuracy": 0.5,
-      "f1": 0.9793103448275862,
-      "mcc": 0.0,
-      "sensitivity": 1.0,
-      "specificity": 0.0,
-      "rf_auc": 0.8485915492957745,
-      "gb_auc": 0.7359154929577465,
-      "n_train": 1184,
-      "n_valid": 148,
-      "positive_rate_train": 0.933277027027027,
-      "positive_rate_valid": 0.9594594594594594
+  "per_task_sensitivity": {
+    "FDA_APPROVED": 0.5755395683453237,
+    "CT_TOX": 0.7
+  },
+  "per_task_specificity": {
+    "FDA_APPROVED": 0.7777777777777778,
+    "CT_TOX": 0.717391304347826
+  },
+  "per_task_metrics": {
+    "auc_roc": {
+      "FDA_APPROVED": 0.7474020783373301,
+      "CT_TOX": 0.755072463768116
     },
-    "CT_TOX": {
-      "auc_roc": 0.8419452887537994,
-      "auc_pr": 0.21724386724386724,
-      "accuracy": 0.9527027027027027,
-      "balanced_accuracy": 0.5,
-      "f1": 0.0,
-      "mcc": 0.0,
-      "sensitivity": 0.0,
-      "specificity": 1.0,
-      "rf_auc": 0.9088145896656534,
-      "gb_auc": 0.6818642350557245,
-      "n_train": 1184,
-      "n_valid": 148,
-      "positive_rate_train": 0.08023648648648649,
-      "positive_rate_valid": 0.0472972972972973
-    }
-  },
-  "test_metrics": {
-    "FDA_APPROVED": {
-      "auc_roc": 0.7545963229416467,
-      "balanced_accuracy": 0.5,
-      "f1": 0.9686411149825784,
-      "mcc": 0.0,
-      "sensitivity": 1.0,
-      "specificity": 0.0,
-      "n_test": 148
+    "auc_pr": {
+      "FDA_APPROVED": 0.9724841829551056,
+      "CT_TOX": 0.25195087837284325
     },
-    "CT_TOX": {
-      "auc_roc": 0.7384057971014493,
-      "balanced_accuracy": 0.5,
-      "f1": 0.0,
-      "mcc": 0.0,
-      "sensitivity": 0.0,
-      "specificity": 1.0,
-      "n_test": 148
+    "f1": {
+      "FDA_APPROVED": 0.7239819004524887,
+      "CT_TOX": 0.25
+    },
+    "mcc": {
+      "FDA_APPROVED": 0.169869230923779,
+      "CT_TOX": 0.22636221685424993
     }
-  },
-  "auc_roc": 0.8323576209027213,
-  "auc_roc_std": 0.009587667851078119,
-  "test_auc_roc": 0.746501060021548,
-  "test_auc_roc_std": 0.008095262920098711,
-  "per_task_auc": {
-    "FDA_APPROVED": 0.8227699530516431,
-    "CT_TOX": 0.8419452887537994
-  },
-  "per_task_test_auc": {
-    "FDA_APPROVED": 0.7545963229416467,
-    "CT_TOX": 0.7384057971014493
   }
 }

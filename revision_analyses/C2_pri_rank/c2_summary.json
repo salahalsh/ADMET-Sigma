@@ -1,0 +1,260 @@
+{
+  "n_predictions": 6649,
+  "n_compounds": 727,
+  "n_tasks": 12,
+  "base_accuracy": 0.7706422018348624,
+  "pri_endpoint_distribution": {
+    "mean": 0.72578757707926,
+    "sd": 0.08936178765860679,
+    "min": 0.2584,
+    "max": 0.8774
+  },
+  "pri_endpoint_category_fraction": {
+    "high": 0.8055346668671981,
+    "moderate": 0.1669423973529854,
+    "low": 0.027522935779816515
+  },
+  "signal_auroc_for_correctness": [
+    {
+      "signal": "pri",
+      "auroc_pooled": 0.7262590701424348,
+      "auroc_pooled_95ci": [
+        0.7094541282595819,
+        0.7425942109519869
+      ],
+      "auroc_within_task": 0.7494044389477903,
+      "auroc_within_task_95ci": [
+        0.7281418903123177,
+        0.7693519038452298
+      ]
+    },
+    {
+      "signal": "ad",
+      "auroc_pooled": 0.5940039159980036,
+      "auroc_pooled_95ci": [
+        0.5701048761363721,
+        0.6157503256462692
+      ],
+      "auroc_within_task": 0.6082719703285542,
+      "auroc_within_task_95ci": [
+        0.5847192363791995,
+        0.6317844584228416
+      ]
+    },
+    {
+      "signal": "ensemble",
+      "auroc_pooled": 0.7841393122688474,
+      "auroc_pooled_95ci": [
+        0.770019600130198,
+        0.7990421696264323
+      ],
+      "auroc_within_task": 0.7822366075240875,
+      "auroc_within_task_95ci": [
+        0.7642530646979013,
+        0.8014914686960356
+      ]
+    },
+    {
+      "signal": "conformal",
+      "auroc_pooled": 0.6069711163153786,
+      "auroc_pooled_95ci": [
+        0.5953687733729071,
+        0.6184833062613843
+      ],
+      "auroc_within_task": 0.6347923905572374,
+      "auroc_within_task_95ci": [
+        0.6183652319967142,
+        0.6503570096277576
+      ]
+    },
+    {
+      "signal": "confidence",
+      "auroc_pooled": 0.6744641097503231,
+      "auroc_pooled_95ci": [
+        0.6563089272838346,
+        0.6920470217824343
+      ],
+      "auroc_within_task": 0.6304415665115514,
+      "auroc_within_task_95ci": [
+        0.6077231799817444,
+        0.6511552260206751
+      ]
+    }
+  ],
+  "pri_auroc_within_confidence_quintiles": [
+    {
+      "confidence_quintile": 0,
+      "n": 1336,
+      "auroc_pri_for_correct_within_task": 0.5912997009664752
+    },
+    {
+      "confidence_quintile": 1,
+      "n": 1327,
+      "auroc_pri_for_correct_within_task": 0.6875952706167939
+    },
+    {
+      "confidence_quintile": 2,
+      "n": 1327,
+      "auroc_pri_for_correct_within_task": 0.767908959563055
+    },
+    {
+      "confidence_quintile": 3,
+      "n": 1327,
+      "auroc_pri_for_correct_within_task": 0.7814679121355511
+    },
+    {
+      "confidence_quintile": 4,
+      "n": 1332,
+      "auroc_pri_for_correct_within_task": 0.8584412069151047
+    }
+  ],
+  "pri_tertiles": [
+    {
+      "pri_tertile_within_task": "low",
+      "n": 2214,
+      "mean_pri": 0.6493147244805783,
+      "accuracy": 0.6025293586269196,
+      "model_auroc_mean_over_tasks": 0.7348199181032194,
+      "balanced_accuracy_mean_over_tasks": 0.6539385578253006,
+      "n_positive": 337
+    },
+    {
+      "pri_tertile_within_task": "mid",
+      "n": 2212,
+      "mean_pri": 0.7487571880650995,
+      "accuracy": 0.8078661844484629,
+      "model_auroc_mean_over_tasks": 0.5734816977353542,
+      "balanced_accuracy_mean_over_tasks": 0.5309798811672891,
+      "n_positive": 163
+    },
+    {
+      "pri_tertile_within_task": "high",
+      "n": 2223,
+      "mean_pri": 0.7790948717948718,
+      "accuracy": 0.9010346378767431,
+      "model_auroc_mean_over_tasks": 0.6754268232079763,
+      "balanced_accuracy_mean_over_tasks": 0.5555053299964013,
+      "n_positive": 113
+    }
+  ],
+  "risk_coverage": [
+    {
+      "coverage": 1.0,
+      "ranked_by": "pri",
+      "n": 6649,
+      "accuracy": 0.7706422018348624,
+      "balanced_accuracy_mean_over_tasks": 0.6558720430150274
+    },
+    {
+      "coverage": 1.0,
+      "ranked_by": "confidence",
+      "n": 6649,
+      "accuracy": 0.7706422018348624,
+      "balanced_accuracy_mean_over_tasks": 0.6558720430150274
+    },
+    {
+      "coverage": 0.9,
+      "ranked_by": "pri",
+      "n": 5976,
+      "accuracy": 0.8107429718875502,
+      "balanced_accuracy_mean_over_tasks": 0.5947350556523094
+    },
+    {
+      "coverage": 0.9,
+      "ranked_by": "confidence",
+      "n": 5976,
+      "accuracy": 0.7908299866131191,
+      "balanced_accuracy_mean_over_tasks": 0.6731894424761046
+    },
+    {
+      "coverage": 0.75,
+      "ranked_by": "pri",
+      "n": 4982,
+      "accuracy": 0.8392211963067041,
+      "balanced_accuracy_mean_over_tasks": 0.5611991373008911
+    },
+    {
+      "coverage": 0.75,
+      "ranked_by": "confidence",
+      "n": 4981,
+      "accuracy": 0.8102790604296326,
+      "balanced_accuracy_mean_over_tasks": 0.6897269825958857
+    },
+    {
+      "coverage": 0.5,
+      "ranked_by": "pri",
+      "n": 3320,
+      "accuracy": 0.8777108433734939,
+      "balanced_accuracy_mean_over_tasks": 0.5438388716599388
+    },
+    {
+      "coverage": 0.5,
+      "ranked_by": "confidence",
+      "n": 3320,
+      "accuracy": 0.8295180722891566,
+      "balanced_accuracy_mean_over_tasks": 0.7361841647260136
+    },
+    {
+      "coverage": 0.25,
+      "ranked_by": "pri",
+      "n": 1657,
+      "accuracy": 0.9124924562462281,
+      "balanced_accuracy_mean_over_tasks": 0.5585144885323502
+    },
+    {
+      "coverage": 0.25,
+      "ranked_by": "confidence",
+      "n": 1659,
+      "accuracy": 0.8221820373719108,
+      "balanced_accuracy_mean_over_tasks": 0.7811051273098514
+    }
+  ],
+  "compound_level": {
+    "spearman_pri_vs_fraction_correct": [
+      0.5475539006923945,
+      4.18205398929475e-58
+    ],
+    "spearman_pri_vs_brier": [
+      -0.4036740199034183,
+      7.235131218028422e-30
+    ],
+    "n": 727
+  },
+  "correlation_between_signals_spearman": {
+    "pri": {
+      "pri": 1.0,
+      "ad": 0.6,
+      "ensemble": 0.468,
+      "conformal": 0.488,
+      "confidence": 0.174
+    },
+    "ad": {
+      "pri": 0.6,
+      "ad": 1.0,
+      "ensemble": 0.213,
+      "conformal": 0.102,
+      "confidence": 0.108
+    },
+    "ensemble": {
+      "pri": 0.468,
+      "ad": 0.213,
+      "ensemble": 1.0,
+      "conformal": 0.396,
+      "confidence": 0.401
+    },
+    "conformal": {
+      "pri": 0.488,
+      "ad": 0.102,
+      "ensemble": 0.396,
+      "conformal": 1.0,
+      "confidence": -0.119
+    },
+    "confidence": {
+      "pri": 0.174,
+      "ad": 0.108,
+      "ensemble": 0.401,
+      "conformal": -0.119,
+      "confidence": 1.0
+    }
+  }
+}

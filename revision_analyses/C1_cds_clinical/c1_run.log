@@ -1,0 +1,32 @@
+09:12:16 split check {'tasks': ['FDA_APPROVED', 'CT_TOX'], 'n_train': 1184, 'n_valid': 148, 'n_test': 148, 'metadata_sizes': {'training_size': 1184, 'validation_size': 148, 'test_size': 148}, 'n_shipped_training_smiles': 1165, 'regen_not_in_shipped': 0, 'shipped_not_in_regen': 0, 'test_in_shipped_train': 0}
+09:12:36 c1_clintox_test.csv: 1/148 12s
+09:13:05 c1_clintox_test.csv: 11/148 41s
+09:13:34 c1_clintox_test.csv: 21/148 71s
+09:14:06 c1_clintox_test.csv: 31/148 102s
+09:14:36 c1_clintox_test.csv: 41/148 133s
+09:15:08 c1_clintox_test.csv: 51/148 164s
+09:15:40 c1_clintox_test.csv: 61/148 196s
+09:16:12 c1_clintox_test.csv: 71/148 228s
+09:16:47 c1_clintox_test.csv: 81/148 263s
+09:17:19 c1_clintox_test.csv: 91/148 295s
+09:17:51 c1_clintox_test.csv: 101/148 327s
+09:18:21 c1_clintox_test.csv: 111/148 358s
+09:18:52 c1_clintox_test.csv: 121/148 388s
+09:19:21 c1_clintox_test.csv: 131/148 418s
+09:19:50 c1_clintox_test.csv: 141/148 447s
+09:20:11 CDS cohort: 91 approved, 40 withdrawn
+09:20:14 c1_cds130.csv: 1/131 3s
+09:20:45 c1_cds130.csv: 11/131 34s
+09:21:16 c1_cds130.csv: 21/131 65s
+09:21:44 c1_cds130.csv: 31/131 93s
+09:22:14 c1_cds130.csv: 41/131 123s
+09:22:44 c1_cds130.csv: 51/131 153s
+09:23:14 c1_cds130.csv: 61/131 183s
+09:23:45 c1_cds130.csv: 71/131 214s
+09:24:16 c1_cds130.csv: 81/131 245s
+09:24:48 c1_cds130.csv: 91/131 277s
+09:25:21 c1_cds130.csv: 101/131 309s
+09:25:53 c1_cds130.csv: 111/131 342s
+09:26:26 c1_cds130.csv: 121/131 375s
+09:26:56 c1_cds130.csv: 131/131 405s
+09:26:56 done

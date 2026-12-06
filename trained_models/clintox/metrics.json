@@ -1,0 +1,39 @@
+{
+  "aggregate": {
+    "mean_auc_roc": 0.7512372710527231,
+    "mean_auc_pr": 0.6122175306639744,
+    "mean_accuracy": 0.652027027027027,
+    "mean_sensitivity": 0.6377697841726618,
+    "mean_specificity": 0.7475845410628019,
+    "mean_f1": 0.48699095022624433,
+    "mean_mcc": 0.19811572388901447,
+    "mean_balanced_accuracy": 0.6926771626177318
+  },
+  "per_task": {
+    "FDA_APPROVED": {
+      "auc_roc": 0.7474020783373301,
+      "auc_pr": 0.9724841829551056,
+      "accuracy": 0.5878378378378378,
+      "sensitivity": 0.5755395683453237,
+      "specificity": 0.7777777777777778,
+      "f1": 0.7239819004524887,
+      "mcc": 0.169869230923779,
+      "balanced_accuracy": 0.6766586730615507,
+      "n_test": 148,
+      "n_test_positive": 139
+    },
+    "CT_TOX": {
+      "auc_roc": 0.755072463768116,
+      "auc_pr": 0.25195087837284325,
+      "accuracy": 0.7162162162162162,
+      "sensitivity": 0.7,
+      "specificity": 0.717391304347826,
+      "f1": 0.25,
+      "mcc": 0.22636221685424993,
+      "balanced_accuracy": 0.708695652173913,
+      "n_test": 148,
+      "n_test_positive": 10
+    }
+  },
+  "training_time_seconds": 76.2
+}

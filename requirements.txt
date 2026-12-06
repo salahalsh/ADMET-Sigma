@@ -1,0 +1,20 @@
+# Versions actually used for every analysis reported in the paper.
+# Recorded from the environment described in
+# revision_analyses/C0_environment/ENVIRONMENT.md (Python 3.13.14).
+#
+# The analysis and figure scripts need only the first block.
+# deepchem is required ONLY by retrain/retrain_models.py and
+# retrain/verify_retrain.py, which use it to download MoleculeNet and to
+# regenerate the scaffold split; it is not needed to recompute any
+# reported statistic from the deposited per-compound outputs.
+
+numpy==2.1.3
+scipy==1.14.1
+pandas==2.3.2
+scikit-learn==1.7.2
+rdkit==2025.3.6
+matplotlib==3.10.6
+joblib==1.5.2
+
+# Model training / checkpoint verification only:
+deepchem==2.5.0

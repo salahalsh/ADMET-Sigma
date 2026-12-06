@@ -1,0 +1,189 @@
+{
+  "n": 94,
+  "class_distribution": {
+    "I": 24,
+    "II": 24,
+    "III": 25,
+    "IV": 21
+  },
+  "four_class_accuracy": 0.5106382978723404,
+  "accuracy_95ci_bootstrap": [
+    0.40425531914893614,
+    0.6063829787234043
+  ],
+  "cohens_kappa": 0.3431566155248366,
+  "majority_class_baseline": {
+    "class": "III",
+    "accuracy": 0.26595744680851063
+  },
+  "adjacent_or_correct_accuracy": 0.9042553191489362,
+  "solubility_axis_accuracy": 0.6595744680851063,
+  "permeability_axis_accuracy": 0.7553191489361702,
+  "per_class": {
+    "I": {
+      "n_true": 24,
+      "n_pred": 39,
+      "sensitivity": 0.625,
+      "precision": 0.38461538461538464,
+      "f1": 0.4761904761904762
+    },
+    "II": {
+      "n_true": 24,
+      "n_pred": 22,
+      "sensitivity": 0.5,
+      "precision": 0.5454545454545454,
+      "f1": 0.5217391304347826
+    },
+    "III": {
+      "n_true": 25,
+      "n_pred": 24,
+      "sensitivity": 0.6,
+      "precision": 0.625,
+      "f1": 0.6122448979591836
+    },
+    "IV": {
+      "n_true": 21,
+      "n_pred": 9,
+      "sensitivity": 0.2857142857142857,
+      "precision": 0.6666666666666666,
+      "f1": 0.4
+    }
+  },
+  "confusion_matrix_rows_true_cols_pred": {
+    "labels": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "matrix": [
+      [
+        15,
+        8,
+        1,
+        0
+      ],
+      [
+        8,
+        12,
+        1,
+        3
+      ],
+      [
+        9,
+        1,
+        15,
+        0
+      ],
+      [
+        7,
+        1,
+        7,
+        6
+      ]
+    ]
+  },
+  "development_overlap": {
+    "in_permeability_fix_holdout_test": [
+      "acyclovir",
+      "amoxicillin",
+      "carbamazepine",
+      "chlorthalidone",
+      "cimetidine",
+      "danazol",
+      "furosemide",
+      "griseofulvin",
+      "hydrochlorothiazide",
+      "metoprolol",
+      "naproxen",
+      "phenytoin",
+      "ranitidine",
+      "theophylline",
+      "verapamil"
+    ],
+    "in_reference_benchmark": [
+      "atenolol",
+      "caffeine",
+      "diazepam",
+      "ibuprofen",
+      "ketoconazole",
+      "metformin",
+      "propranolol",
+      "terfenadine"
+    ],
+    "note": "Drugs that informed the 2026-10-03 permeability fix. Accuracy on the remainder is reported below."
+  },
+  "input": "descriptor-only (no Deep-PK Caco-2/HIA), current BCSClassifier",
+  "independent_subset": {
+    "n": 71,
+    "four_class_accuracy": 0.4507042253521127
+  },
+  "threshold_sweep": [
+    {
+      "solubility_threshold_logS": -5.0,
+      "n": 94,
+      "accuracy": 0.4574468085106383,
+      "kappa": 0.27043068026175615
+    },
+    {
+      "solubility_threshold_logS": -4.75,
+      "n": 94,
+      "accuracy": 0.4787234042553192,
+      "kappa": 0.29946768060836504
+    },
+    {
+      "solubility_threshold_logS": -4.5,
+      "n": 94,
+      "accuracy": 0.5106382978723404,
+      "kappa": 0.3427572579419364
+    },
+    {
+      "solubility_threshold_logS": -4.25,
+      "n": 94,
+      "accuracy": 0.48936170212765956,
+      "kappa": 0.3145982075041774
+    },
+    {
+      "solubility_threshold_logS": -4.0,
+      "n": 94,
+      "accuracy": 0.5106382978723404,
+      "kappa": 0.3431566155248366
+    },
+    {
+      "solubility_threshold_logS": -3.75,
+      "n": 94,
+      "accuracy": 0.5,
+      "kappa": 0.32887741151450706
+    },
+    {
+      "solubility_threshold_logS": -3.5,
+      "n": 94,
+      "accuracy": 0.48936170212765956,
+      "kappa": 0.3145982075041774
+    },
+    {
+      "solubility_threshold_logS": -3.25,
+      "n": 94,
+      "accuracy": 0.5,
+      "kappa": 0.33009855951478395
+    },
+    {
+      "solubility_threshold_logS": -3.0,
+      "n": 94,
+      "accuracy": 0.5,
+      "kappa": 0.330504621912411
+    }
+  ],
+  "esol": {
+    "n_compounds": 101,
+    "rmse": 1.052,
+    "mae": 0.847,
+    "r2": 0.508,
+    "spearman_rho": 0.891,
+    "spearman_p": 9.345582866416495e-36,
+    "residual_mean": -0.63,
+    "residual_std": 0.842,
+    "delaney_2004_rmse": 0.75,
+    "source": "AqSolDB curated subset (Sorkun et al. 2019)"
+  }
+}

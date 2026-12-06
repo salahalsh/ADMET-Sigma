@@ -1,0 +1,2 @@
+n=95 acc=0.558 kappa=0.408 per_class={'I': np.float64(0.62), 'II': np.float64(0.62), 'III': np.float64(0.6), 'IV': np.float64(0.36)}
+sol-axis=0.695 perm-axis=0.779 indep n=72 acc=0.5

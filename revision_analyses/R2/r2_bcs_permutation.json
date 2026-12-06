@@ -1,0 +1,46 @@
+{
+  "source": "revision_analyses\\C3_bcs\\c3_bcs_per_drug_corrected.csv",
+  "n": 95,
+  "n_permutations": 100000,
+  "seed": 20261206,
+  "observed": {
+    "four_class_accuracy": 0.5579,
+    "adjacent_or_correct": 0.9158,
+    "cohens_kappa": 0.4081
+  },
+  "baselines": {
+    "uniform_4_class": 0.25,
+    "majority_class": {
+      "class": "III",
+      "accuracy": 0.2632
+    },
+    "independent_marginals_p_e": 0.2531
+  },
+  "permutation_null_four_class": {
+    "mean": 0.2531,
+    "sd": 0.0437,
+    "p2.5": 0.1684,
+    "p97.5": 0.3368,
+    "max": 0.4526,
+    "p_value": 9.99990000099999e-06
+  },
+  "permutation_null_adjacent": {
+    "mean": 0.7525,
+    "sd": 0.0434,
+    "p_value": 1.999980000199998e-05
+  },
+  "class_distribution": {
+    "experimental": {
+      "I": 24,
+      "II": 24,
+      "III": 25,
+      "IV": 22
+    },
+    "predicted": {
+      "I": 36,
+      "II": 25,
+      "III": 24,
+      "IV": 10
+    }
+  }
+}

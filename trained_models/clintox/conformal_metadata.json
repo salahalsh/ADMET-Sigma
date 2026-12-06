@@ -1,0 +1,12 @@
+{
+  "alpha": 0.1,
+  "n_tasks_calibrated": 2,
+  "tasks": [
+    "FDA_APPROVED",
+    "CT_TOX"
+  ],
+  "quantiles": {
+    "FDA_APPROVED": 0.1621409562441375,
+    "CT_TOX": 0.1770843520256645
+  }
+}

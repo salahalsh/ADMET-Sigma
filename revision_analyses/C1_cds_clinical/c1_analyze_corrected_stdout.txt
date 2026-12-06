@@ -1,0 +1,280 @@
+{
+ "A_clintox_test": {
+  "n_test": 148,
+  "n_cds_withheld_or_failed": 5,
+  "n_approved": 133,
+  "n_failed_tox": 10,
+  "cds": {
+   "comparison": "A approved vs failed-tox",
+   "metric": "cds",
+   "n_good": 133,
+   "n_bad": 10,
+   "median_good": 62.5,
+   "median_bad": 58.0,
+   "iqr_good": [
+    54.6,
+    67.2
+   ],
+   "iqr_bad": [
+    42.975,
+    63.949999999999996
+   ],
+   "auroc": 0.662781954887218,
+   "auroc_95ci": [
+    0.4951033834586466,
+    0.8222368421052628
+   ],
+   "mannwhitney_p_two_sided": 0.08729636169731508,
+   "rank_biserial": 0.32556390977443606
+  },
+  "cds_no_clintox": {
+   "comparison": "A approved vs failed-tox",
+   "metric": "cds_no_clintox",
+   "n_good": 133,
+   "n_bad": 10,
+   "median_good": 63.9,
+   "median_bad": 61.599999999999994,
+   "iqr_good": [
+    56.1,
+    68.6
+   ],
+   "iqr_bad": [
+    47.475,
+    64.4
+   ],
+   "auroc": 0.6142857142857142,
+   "auroc_95ci": [
+    0.41652255639097746,
+    0.794360902255639
+   ],
+   "mannwhitney_p_two_sided": 0.23041467032715313,
+   "rank_biserial": 0.22857142857142843
+  },
+  "reference_clintox_model_ct_tox": {
+   "comparison": "A approved vs failed-tox",
+   "metric": "1 - clintox_ct_tox (the model trained on this endpoint)",
+   "n_good": 132,
+   "n_bad": 10,
+   "median_good": 0.9479339292401586,
+   "median_bad": 0.8915055732492363,
+   "iqr_good": [
+    0.9258523562456362,
+    0.9764762441505862
+   ],
+   "iqr_bad": [
+    0.8450889151383733,
+    0.9270051256280556
+   ],
+   "auroc": 0.7848484848484849,
+   "auroc_95ci": [
+    0.5909090909090909,
+    0.9424242424242425
+   ],
+   "mannwhitney_p_two_sided": 0.0027537329363031145,
+   "rank_biserial": 0.5696969696969698
+  },
+  "dimensions": [
+   {
+    "comparison": "A approved vs failed-tox",
+    "metric": "cds_drug_likeness",
+    "n_good": 133,
+    "n_bad": 10,
+    "median_good": 80.3,
+    "median_bad": 74.15,
+    "iqr_good": [
+     67.2,
+     86.4
+    ],
+    "iqr_bad": [
+     59.425,
+     86.175
+    ],
+    "auroc": 0.5627819548872179,
+    "auroc_95ci": [
+     0.34135338345864663,
+     0.7609210526315788
+    ],
+    "mannwhitney_p_two_sided": 0.5111715326253594,
+    "rank_biserial": 0.12556390977443588,
+    "p_holm_across_dimensions": 1.0
+   },
+   {
+    "comparison": "A approved vs failed-tox",
+    "metric": "cds_metabolic_stability",
+    "n_good": 133,
+    "n_bad": 10,
+    "median_good": 55.0,
+    "median_bad": 47.0,
+    "iqr_good": [
+     50.0,
+     65.0
+    ],
+    "iqr_bad": [
+     40.0,
+     53.75
+    ],
+    "auroc": 0.7157894736842105,
+    "auroc_95ci": [
+     0.5424342105263158,
+     0.8587218045112778
+    ],
+    "mannwhitney_p_two_sided": 0.020479102532604834,
+    "rank_biserial": 0.43157894736842106,
+    "p_holm_across_dimensions": 0.10239551266302417
+   },
+   {
+    "comparison": "A approved vs failed-tox",
+    "metric": "cds_safety_profile",
+    "n_good": 133,
+    "n_bad": 10,
+    "median_good": 47.5,
+    "median_bad": 33.75,
+    "iqr_good": [
+     35.0,
+     55.0
+    ],
+    "iqr_bad": [
+     19.5,
+     41.875
+    ],
+    "auroc": 0.6796992481203007,
+    "auroc_95ci": [
+     0.4976973684210526,
+     0.8293327067669174
+    ],
+    "mannwhitney_p_two_sided": 0.05875436388789194,
+    "rank_biserial": 0.3593984962406014,
+    "p_holm_across_dimensions": 0.23501745555156775
+   },
+   {
+    "comparison": "A approved vs failed-tox",
+    "metric": "cds_permeability",
+    "n_good": 133,
+    "n_bad": 10,
+    "median_good": 50.0,
+    "median_bad": 50.0,
+    "iqr_good": [
+     45.0,
+     55.0
+    ],
+    "iqr_bad": [
+     46.25,
+     53.75
+    ],
+    "auroc": 0.5439849624060149,
+    "auroc_95ci": [
+     0.3732988721804511,
+     0.7214473684210525
+    ],
+    "mannwhitney_p_two_sided": 0.6291085887846558,
+    "rank_biserial": 0.08796992481202981,
+    "p_holm_across_dimensions": 1.0
+   },
+   {
+    "comparison": "A approved vs failed-tox",
+    "metric": "cds_physicochemical",
+    "n_good": 133,
+    "n_bad": 10,
+    "median_good": 90.0,
+    "median_bad": 80.0,
+    "iqr_good": [
+     70.0,
+     90.0
+    ],
+    "iqr_bad": [
+     61.25,
+     87.5
+    ],
+    "auroc": 0.5902255639097744,
+    "auroc_95ci": [
+     0.4052067669172933,
+     0.7684774436090223
+    ],
+    "mannwhitney_p_two_sided": 0.33290164218263674,
+    "rank_biserial": 0.18045112781954886,
+    "p_holm_across_dimensions": 0.9987049265479102
+   }
+  ],
+  "safety_no_clintox": {
+   "comparison": "A approved vs failed-tox",
+   "metric": "cds_safety_no_clintox",
+   "n_good": 133,
+   "n_bad": 10,
+   "median_good": 52.5,
+   "median_bad": 43.5,
+   "iqr_good": [
+    40.0,
+    60.0
+   ],
+   "iqr_bad": [
+    30.5,
+    54.375
+   ],
+   "auroc": 0.5894736842105264,
+   "auroc_95ci": [
+    0.40035714285714286,
+    0.7454981203007518
+   ],
+   "mannwhitney_p_two_sided": 0.34739618011257345,
+   "rank_biserial": 0.17894736842105274
+  }
+ },
+ "B_cds130": {
+  "n": 131,
+  "n_cds_withheld_or_failed": 0,
+  "withheld": [],
+  "cds": {
+   "comparison": "B approved vs withdrawn",
+   "metric": "cds",
+   "n_good": 91,
+   "n_bad": 40,
+   "median_good": 63.1,
+   "median_bad": 56.900000000000006,
+   "iqr_good": [
+    51.7,
+    67.55000000000001
+   ],
+   "iqr_bad": [
+    50.45,
+    68.075
+   ],
+   "auroc": 0.5483516483516483,
+   "auroc_95ci": [
+    0.4363907967032967,
+    0.6637396978021978
+   ],
+   "mannwhitney_p_two_sided": 0.38043539112120217,
+   "rank_biserial": 0.09670329670329658
+  },
+  "dimensions": [
+   {
+    "comparison": "B approved vs withdrawn",
+    "metric": "cds_drug_likeness",
+    "n_good": 91,
+    "n_bad": 40,
+    "median_good": 80.3,
+    "median_bad": 82.9,
+    "iqr_good": [
+     69.85,
+     87.25
+    ],
+    "iqr_bad": [
+     68.325,
+     89.45
+    ],
+    "auroc": 0.4407967032967033,
+    "auroc_95ci": [
+     0.335570054945055,
+     0.5550892857142857
+    ],
+    "mannwhitney_p_two_sided": 0.2825947067997202,
+    "rank_biserial": -0.11840659340659343,
+    "p_holm_across_dimensions": 0.5651894135994404
+   },
+   {
+    "comparison": "B approved vs withdrawn",
+    "metric": "cds_metabolic_stability",
+    "n_good": 91,
+    "n_bad": 40,
+    "median_good": 50.0,
+    "me
