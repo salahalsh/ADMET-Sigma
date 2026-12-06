@@ -1,5 +1,8 @@
-# Normalise line endings so the repository is identical on every platform.
-* text=auto eol=lf
+# Store text with LF in the repository, but check it out in the platform's own
+# convention. Do NOT add eol=lf: that would force LF into the working tree on
+# Windows too, where Python writes CRLF, and every regenerated csv and json
+# would then differ from the committed copy by one byte per line.
+* text=auto
 
 # Binary: never touch these.
 *.pdf   binary

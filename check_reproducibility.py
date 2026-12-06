@@ -83,12 +83,34 @@ def run(script: str) -> tuple[bool, str, float]:
 
 
 def git_dirty() -> list[str]:
+    """Paths that differ from the committed copy, ignoring line endings.
+
+    Line endings are deliberately not part of the claim. Git checks text out in
+    the platform's own convention, and Python writes it back the same way, so a
+    file regenerated on Windows differs from the same file regenerated on Linux
+    by one byte per line while being identical in content. `git diff` is asked
+    to ignore that, so the result is the same on either platform.
+    """
     try:
         out = subprocess.run(["git", "status", "--porcelain"], cwd=HERE,
                              capture_output=True, text=True, check=True).stdout
     except (subprocess.CalledProcessError, FileNotFoundError):
         return []
-    return [ln for ln in out.splitlines() if ln.strip()]
+    dirty = []
+    for ln in out.splitlines():
+        if not ln.strip():
+            continue
+        path = ln.strip().split(maxsplit=1)[-1].strip('"')
+        # Untracked, staged or deleted: report as-is, no content comparison.
+        if ln[:2].strip() in {"??", "A", "D", "R"}:
+            dirty.append(ln)
+            continue
+        same = subprocess.run(
+            ["git", "diff", "--quiet", "--ignore-cr-at-eol", "--", path],
+            cwd=HERE, capture_output=True)
+        if same.returncode != 0:
+            dirty.append(ln)
+    return dirty
 
 
 def main() -> int:
