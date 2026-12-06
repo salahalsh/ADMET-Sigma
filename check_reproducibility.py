@@ -98,11 +98,17 @@ def main() -> int:
                          "to the committed ones (needs a clean git tree)")
     args = ap.parse_args()
 
-    if args.strict and git_dirty():
-        print("REFUSING --strict: the working tree is already dirty, so a "
-              "difference afterwards would not be attributable to these "
-              "scripts. Commit or stash first.")
-        return 2
+    if args.strict:
+        already = [ln for ln in git_dirty()
+                   if not ln.strip().split()[-1].lower().endswith(
+                       (".pdf", ".png", ".svg"))]
+        if already:
+            print("REFUSING --strict: these data files are already modified, "
+                  "so a difference afterwards would not be attributable to "
+                  "these scripts. Commit, stash or restore them first.")
+            for ln in already:
+                print(f"  {ln}")
+            return 2
 
     print(f"Running {len(OPEN_SCRIPTS)} open analyses with "
           f"{sys.executable}\n")
@@ -124,17 +130,26 @@ def main() -> int:
     print(f"All {len(OPEN_SCRIPTS)} open analyses ran.")
 
     if args.strict:
-        dirty = git_dirty()
-        if dirty:
-            print("\nNOT BYTE-IDENTICAL: re-running changed these files:")
-            for ln in dirty:
+        # A rendered figure embeds a creation timestamp, so its bytes change on
+        # every run however identical the content. Only the data outputs carry
+        # a reproducibility claim, so only they decide the exit status.
+        rendered_suffixes = (".pdf", ".png", ".svg")
+        data, rendered = [], []
+        for ln in git_dirty():
+            (rendered if ln.strip().split()[-1].lower().endswith(rendered_suffixes)
+             else data).append(ln)
+
+        if rendered:
+            print(f"{len(rendered)} rendered figure(s) differ, as expected: a "
+                  "PDF embeds its creation time.")
+        if data:
+            print("\nNOT REPRODUCIBLE: re-running changed these data files, so "
+                  "the committed results and this code disagree:")
+            for ln in data:
                 print(f"  {ln}")
-            print("\nFigure PDFs embed a creation timestamp and will differ "
-                  "on every run; that is expected. A difference in a .csv or "
-                  ".json file is not, and means the committed results and "
-                  "this code disagree.")
             return 1
-        print("Byte-identical: every regenerated file matches the committed copy.")
+        print("Byte-identical: every regenerated data file matches the "
+              "committed copy.")
     return 0
 
 
