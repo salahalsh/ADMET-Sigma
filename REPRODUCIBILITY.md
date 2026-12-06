@@ -1,12 +1,19 @@
 # What in this repository can be run, and what cannot
 
 This file exists so that nobody has to find out by trying. The repository holds
-two kinds of code and the difference decides what a reader can check.
+42 scripts of two kinds, and the difference decides what a reader can check.
+
+- **22** call the closed prediction engine and cannot be run outside it.
+- **20** do not. Of those, the **14** that recompute a reported statistic or
+  redraw a reported figure are run by `check_reproducibility.py` and have been
+  confirmed to pass in a fresh clone with only `requirements.txt` installed.
+  The remaining six are the three model-layer scripts, which additionally need
+  public MoleculeNet data or the Zenodo deposit, and the three first-submission
+  scripts kept as the record of that round.
 
 **Open.** Recomputes a reported statistic, or redraws a reported figure, from
-the per-compound outputs committed here. Needs only `requirements.txt`. All 14
-of the analyses below were confirmed to run in a fresh clone, and the three
-`R2/` analyses regenerate their JSON byte for byte.
+the per-compound outputs committed here. Needs only `requirements.txt`. Every
+regenerated `.csv` and `.json` comes back identical to the committed copy.
 
 **Engine.** Produced those per-compound outputs by calling the ADMET-Sigma
 prediction engine, which is **not released** (see

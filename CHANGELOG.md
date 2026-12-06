@@ -26,9 +26,10 @@ behind the revision and corrects several things the first package got wrong.
 - `check_reproducibility.py` - runs the 14 analyses a reader can run and
   reports PASS or FAIL for each. `--strict` additionally requires every
   regenerated `.csv` and `.json` to be byte-identical to the committed copy.
-- `REPRODUCIBILITY.md` - a per-script manifest stating, for all 38 scripts,
-  whether a reader can run it or whether it requires the closed prediction
-  engine and is committed only as the record of what was run.
+- `REPRODUCIBILITY.md` - a per-script manifest stating, for each of the 42
+  scripts, whether a reader can run it (20 of them) or whether it requires the
+  closed prediction engine and is committed only as the record of what was run
+  (22 of them).
 - `DATA_SOURCES.md` - provenance and licence terms per committed dataset,
   including the CC BY-SA 3.0 condition on the ChEMBL-derived columns.
 - `requirements.txt` pinned to the versions that produced the results, and
